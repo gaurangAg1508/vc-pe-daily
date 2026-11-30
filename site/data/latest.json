@@ -1,11 +1,11 @@
 {
-  "date": "2026-11-29",
-  "generated_at": "2026-11-29T11:44:27.407586+08:00",
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T12:14:03.219410+08:00",
   "timezone": "Asia/Singapore",
   "title": "VC & PE Daily",
   "subtitle": "One deal. One investor lens. Fifteen minutes of learning.",
   "sources_checked": 15,
-  "candidate_count": 55,
+  "candidate_count": 32,
   "sources_with_errors": [
     "Entrackr: HTTPError: HTTP Error 404: Not Found",
     "Tech.eu: HTTPError: HTTP Error 403: Forbidden",
@@ -15,111 +15,128 @@
   ],
   "case_study": {
     "story": {
-      "title": "Indian Startup IPO Tracker 2026",
-      "url": "https://inc42.com/features/indian-startup-ipo-tracker-2026/",
-      "summary": "Dalal Street emerged as a founder’s paradise in 2025, with 18 Indian startups listing on the bourses and collectively mopping…",
-      "source": "Inc42",
-      "region": "India",
-      "published_at": "2026-11-29T00:22:54+00:00"
+      "title": "Profitable French startup Korben raises €10.2 million to give Europe control over its robots’ brains",
+      "url": "https://www.eu-startups.com/2026/11/profitable-french-startup-korben-raises-e10-2-million-to-give-europe-control-over-its-robots-brains/",
+      "summary": "Korben, a Paris-based robotics software and AI platform publisher for service robots, has raised €10.2 million in Seed funding at a €36.2 million valuation. The round brings together Tiresias Angels, BPIFrance and two private banks. TIRESIAS Angels, the investor club led by founder Thierry Andrieux, provided most of the funds, while BPIFrance contributed €2 million, […] The post Profitable French startup Korben raises €10.2 million to give Europe control over its robots’ brains appeared first on EU-Startups .",
+      "source": "EU-Startups",
+      "region": "Global",
+      "published_at": "2026-11-27T10:18:05+00:00"
     },
     "analysis": {
-      "company_at_a_glance": "The provided news item covers the broader macro landscape of Indian startup exits in 2025, specifically tracking 18 Indian tech startups that successfully completed Initial Public Offerings (IPOs) on Dalal Street (the Indian stock market). Individual company names, valuations, sector breakdowns, and specific financial metrics were not disclosed in the supplied article excerpt.",
-      "what_happened": "In 2025, Dalal Street became a major exit destination for late-stage venture capital in India, with 18 startups listing on the public bourses and raising capital from public market investors. The excerpt highlights a strong market window for tech listings in India. Further details on individual deal sizes, specific company metrics, or total capital raised are unavailable in the excerpt. Readers can view full details at the publisher's site: https://inc42.com/features/indian-startup-ipo-tracker-2026/.",
+      "company_at_a_glance": "The selected story concerns Profitable French startup Korben. The RSS excerpt is a starting point, not a full company profile.",
+      "what_happened": "Korben, a Paris-based robotics software and AI platform publisher for service robots, has raised €10.2 million in Seed funding at a €36.2 million valuation. The round brings together Tiresias Angels, BPIFrance and two private banks. TIRESIAS Angels, the investor club led by founder Thierry Andrieux, provided most of the funds, while BPIFrance contributed €2 million, […] The post Profitable French startup Korben raises €10.2 million to give Europe control over its robots’ brains appeared first on EU-Startups .",
       "deal_facts": [
         {
-          "label": "Number of Startups Listed",
-          "value": "18 Indian startups (Reported)"
+          "label": "Company",
+          "value": "Profitable French startup Korben"
         },
         {
-          "label": "Listing Year",
-          "value": "2025 (Reported)"
+          "label": "Deal type",
+          "value": "Not confirmed from the available RSS excerpt"
         },
         {
-          "label": "Listing Bourses / Venues",
-          "value": "Dalal Street / Indian Stock Exchanges (Reported)"
+          "label": "Amount raised / deal value",
+          "value": "Not reported in the available RSS excerpt"
         },
         {
-          "label": "Total Capital Mopped Up / Raised",
-          "value": "Not disclosed in the supplied article excerpt (Crucial for assessing average IPO tranche size and public market depth)."
+          "label": "Valuation",
+          "value": "Not reported in the available RSS excerpt"
         },
         {
-          "label": "Individual Company Names & Sectors",
-          "value": "Not disclosed in the supplied article excerpt (Crucial for evaluating sector-specific exit multiples and public market appetite)."
-        },
-        {
-          "label": "Average Post-IPO Market Capitalisation",
-          "value": "Not disclosed in the supplied article excerpt (Crucial for benchmarking target exit valuations in portfolio models)."
+          "label": "Investors",
+          "value": "Verify in the original article"
         }
       ],
       "business_model": {
-        "plain_english": "The article references a macro wave of late-stage tech startups transitioning from private venture backing to public ownership by selling shares to institutional and retail stock market investors via Initial Public Offerings (IPOs).",
-        "customer": "Public market institutional investors (e.g., mutual funds, foreign portfolio investors) and retail investors on Indian stock bourses.",
-        "revenue_engine": "The individual underlying companies generate revenue through their respective commercial business models, which are not detailed in the supplied excerpt.",
+        "plain_english": "The available headline and excerpt do not contain enough information to describe the company's full business model reliably.",
+        "customer": "Not established from the available excerpt",
+        "revenue_engine": "Not established from the available excerpt",
         "unit_economics_to_check": [
-          "Draft Red Herring Prospectus (DRHP) Revenue Growth Rates (Not disclosed in the supplied article excerpt)",
-          "EBITDA Margins and Contribution Margins prior to listing (Not disclosed in the supplied article excerpt)",
-          "Customer Acquisition Cost (CAC) vs. Lifetime Value (LTV) efficiency at scale (Not disclosed in the supplied article excerpt)",
-          "Post-listing lock-up periods and institutional anchor allocation percentages (Not disclosed in the supplied article excerpt)"
+          "Gross margin",
+          "Customer acquisition cost (CAC)",
+          "Retention / repeat purchase",
+          "Contribution margin"
         ]
       },
       "why_now": [
-        "Possible investor rationale: Strong domestic liquidity in Indian public markets (via retail Mutual Fund Systematic Investment Plans) creates a reliable exit window for venture capital funds seeking DPI (Distributed to Paid-In capital).",
-        "Possible investor rationale: Institutional investors in late-stage private markets are prioritizing liquidity and cash returns over paper valuations (TVPI), driving mature startups toward public listings.",
-        "Possible investor rationale: Regulatory maturation and streamlined DRHP review processes by SEBI (Securities and Exchange Board of India) have reduced friction for tech startup listings."
+        "The company may need capital to reach its next operating milestone, but the use of proceeds needs to be verified.",
+        "Investors may be backing a market opportunity or evidence of traction; the excerpt alone cannot establish which factor drove the decision."
       ],
       "investor_view": {
-        "verdict": "Not yet; conditional interest",
-        "thesis": "While the broader macro trend of 18 Indian startup IPOs in 2025 validates the Indian market as a viable exit destination for venture capital, investing directly in new IPO issuances or late-stage candidates requires granular company-specific prospectus data. We maintain high macro interest in Indian tech liquidity, but defer individual stock allocation until DRHP filings and valuation multiples are evaluated.",
+        "verdict": "Do not make an investment decision yet — conditional interest only",
+        "thesis": "The story is worth investigating, but a funding announcement is not evidence by itself that the company is a good investment. The thesis depends on market size, differentiated product, repeatable growth and a price that leaves room for returns.",
         "reasons_to_be_interested": [
-          "Demonstrated liquidity window on Dalal Street proves venture capital funds can achieve cash exits (DPI) in India without relying solely on cross-border M&A.",
-          "A high count of tech IPOs (18 companies) suggests broad public investor appetite across multiple technology verticals rather than a single isolated stock surge."
+          "The company has attracted financing or deal attention (verify the transaction details).",
+          "The sector may offer a meaningful market opportunity (validate using independent market data)."
         ],
         "what_must_be_true": [
-          "The underlying listing companies must exhibit clear paths to GAAP net profitability or strong positive contribution margins to sustain post-IPO trading multiples.",
-          "Public market valuations must offer reasonable entry multiples (e.g., Enterprise Value / Revenue or Price / Earnings) relative to long-term growth forecasts."
+          "Customers have a painful problem and are willing to pay.",
+          "Growth is repeatable and does not depend on uneconomic customer acquisition.",
+          "The company has a defensible advantage.",
+          "The entry valuation allows an attractive return under realistic exit assumptions."
         ]
       },
       "risks": [
-        "Risk: Post-IPO price inflation followed by lock-up expiry dumps. Why it matters: Early public market volatility can diminish realized returns when VC fund lock-up periods expire 6–18 months post-listing. How to test: Analyze lock-up schedules, anchor investor holding terms, and historical 12-month post-IPO stock performance of recent listings.",
-        "Risk: Over-reliance on macro liquidity rather than fundamental company earnings. Why it matters: If market sentiment shifts or domestic retail inflows slow down, late-stage valuations may collapse. How to test: Stress-test individual company revenue and earnings models against historical market downturns.",
-        "Risk: Complete lack of company-specific financial disclosures in the excerpt. Why it matters: Investment decisions cannot be made on aggregate ecosystem news without firm-level unit economics. How to test: Request and review full SEBI DRHP filings for each candidate startup."
+        {
+          "risk": "Weak product-market fit",
+          "why_it_matters": "Headline growth can hide poor retention or one-off demand.",
+          "how_to_test": "Review customer cohorts, repeat rates, churn and reference calls."
+        },
+        {
+          "risk": "Unattractive unit economics",
+          "why_it_matters": "A fast-growing business can destroy value if each incremental customer loses money.",
+          "how_to_test": "Review CAC, gross margin, payback period and contribution margin by cohort."
+        },
+        {
+          "risk": "Valuation and dilution",
+          "why_it_matters": "Even a strong company can be a poor investment if the entry price is too high or future funding dilutes ownership.",
+          "how_to_test": "Obtain the cap table, valuation, share class and fully diluted ownership schedule."
+        }
       ],
       "diligence": [
         {
-          "request": "SEBI DRHP filings and audited historical financial statements for the listed startups",
-          "why": "To verify underlying revenue growth, net profit margins, capital efficiency, and risk disclosures before allocating capital."
+          "request": "Monthly revenue, growth and gross margin for the last 24 months.",
+          "why": "Tests growth quality and whether scale is improving economics."
         },
         {
-          "request": "Cap table evolution and historical VC entry valuations for the 18 IPO companies",
-          "why": "To calculate historical Multiple on Invested Capital (MOIC) and Internal Rate of Return (IRR) realized by early versus late-stage venture funds."
+          "request": "Customer cohorts, churn, repeat purchase and top-customer concentration.",
+          "why": "Tests whether demand is durable rather than one-off."
         },
         {
-          "request": "Post-IPO trading liquidity and lock-up agreement structures for founders and institutional backers",
-          "why": "To evaluate public float availability and assess risk of price dilution upon expiry of institutional lock-up periods."
+          "request": "CAC, payback period, contribution margin and channel-level acquisition costs.",
+          "why": "Tests whether growth can be scaled profitably."
+        },
+        {
+          "request": "Current cap table, round valuation, security type, liquidation preference and pro-rata rights.",
+          "why": "Shows ownership, dilution and downside protection."
+        },
+        {
+          "request": "Use of proceeds, monthly burn, runway and milestones for the next 18–24 months.",
+          "why": "Tests whether the capital raised is enough to reach a value-creating milestone."
         }
       ],
       "concept_lesson": {
-        "name": "Portfolio Construction",
-        "definition": "Portfolio construction is the strategic blueprint used by venture capital and private equity fund managers to allocate committed capital across deal stages, sectors, check sizes, and follow-on reserves. The goal is to maximize overall fund returns—aiming for top-quartile performance, typically 3x net Total Value to Paid-In capital (TVPI)—while systematically managing concentration risk, stage risk, and the inherent high failure rate of early-stage investments. Key finance concepts include DPI (Distributed to Paid-In capital, which measures actual cash returned to investors), TVPI (total unrealized and realized fund value relative to capital called), MOIC (Multiple on Invested Capital), and Reserve Ratios (capital set aside for follow-on checks in winning portfolio companies).",
-        "formula": "Portfolio Exposure = Capital Invested in a Single Company / Total Fund Commitments\nTarget Number of Investments = Total Initial Investment Allocation / Average Initial Check Size\nReserve Allocation = Total Fund Commitments * Reserve Ratio Target (%)",
-        "connection_to_deal": "The Inc42 report notes that 18 Indian startups went public in 2025. In portfolio construction, late-stage exits like IPOs are the primary mechanism for converting paper returns (TVPI) into actual cash distributions (DPI) to Limited Partners (LPs). A fund manager's portfolio construction strategy determines whether having 1 or 2 out of 18 portfolio companies go public generates enough cash returns to payout the entire fund balance.",
-        "worked_example": "Because specific fund allocation figures for the 18 listed startups are not disclosed in the article excerpt, we use a hypothetical portfolio construction model to illustrate how venture returns depend on portfolio design.\n\nHypothetical Fund Assumptions:\n- Total Fund Commitments: $100,000,000 [Hypothetical]\n- Management Fees & Expenses (20% over fund life): $20,000,000 [Hypothetical]\n- Net Capital Available for Investment: $80,000,000 [Hypothetical]\n- Initial Investment Pool (50% of Net Capital): $40,000,000 [Hypothetical]\n- Follow-on Reserve Pool (50% of Net Capital): $40,000,000 [Hypothetical]\n- Target Portfolio Size: 20 companies [Hypothetical]\n- Average Initial Check Size per Company: $2,000,000 [Hypothetical]\n  * Breakdown: $40,000,000 Initial Pool / 20 Companies = $2,000,000 [Hypothetical]\n- Target Ownership at Series A: 10% [Hypothetical]\n- Dilution by IPO (after Series B, C, Pre-IPO stages): 50% retained ownership -> 5% ownership at IPO [Hypothetical]\n\nOutcome Simulation (Power Law Distribution):\n- 12 Companies fail entirely (0x return): $0 returned [Hypothetical]\n- 5 Companies return capital (1x return on total invested): $15,000,000 returned [Hypothetical]\n- 2 Companies achieve modest exits ($50M exit valuation each at 5% ownership): 2 * ($50M * 5%) = $5,000,000 returned [Hypothetical]\n- 1 Breakout IPO Company (like the 18 listed on Dalal Street in 2025) hits a $5,600,000,000 ($5.6B) public valuation at 5% final fund ownership [Hypothetical]\n  * Value generated by 1 IPO: $5,600,000,000 * 5% = $280,000,000 returned [Hypothetical]\n\nFund Level Return Calculation:\n- Total Cash Returned to Fund = $0 + $15,000,000 + $5,000,000 + $280,000,000 = $300,000,000 [Hypothetical]\n- Net Fund MOIC / TVPI / DPI = Total Cash Returned ($300M) / Total Fund Commitments ($100M) = 3.0x [Hypothetical]\n- Individual Company Portfolio Exposure for the IPO Winner = Total Invested in Winner ($2M initial + $6M reserves = $8M) / Total Fund ($100M) = 8.0% [Hypothetical]\n\nSummary of Data Sources in Example:\n- Reported numbers from article: 0 (The article excerpt provides macro context of 18 IPOs but no fund-level figures).\n- Hypothetical numbers: All numerical inputs above ($100M fund, 20 companies, $2M check size, 5% final ownership, $5.6B exit) are strictly hypothetical illustrations for teaching portfolio construction logic.",
-        "takeaway": "In VCIC and investment practice, portfolio construction dictates that venture returns are defined by a power-law distribution where a tiny minority of investments (e.g., 1 or 2 IPOs out of 20 investments) generate 80-90% of total fund returns. Funds must size initial checks and manage reserves disciplinedly so that ownership in winning companies is sufficient to return the entire fund upon public exit."
+        "name": "Due diligence",
+        "definition": "Due diligence is the process of testing whether a company's claims, economics, team, market and risks support the proposed investment decision and price.",
+        "formula": "Organise diligence into market, product, customers, competition, financials, team, legal/regulatory and transaction terms. For each claim, identify evidence, owner and unresolved risk.",
+        "connection_to_deal": "The excerpt does not disclose enough transaction detail to calculate this concept for the selected company. Use the clearly labelled illustration to learn the mechanics, then plug in verified deal terms if the article reports them.",
+        "worked_example": "Illustrative example: rather than accepting 'high retention', request cohort retention by month, customer segment, gross revenue retention and net revenue retention, then reconcile the figures to source data.",
+        "takeaway": "Separate a company's operating quality from the price and terms at which you invest."
       },
       "vcic": {
-        "sample_recommendation": "Recommendation: PASS on participating in broad market IPO allocation without company-level filings; MAINTAIN tracking of Indian tech public market liquidity metrics.\n\nKey Logic: The Inc42 report confirms 18 Indian startup IPOs in 2025, validating Dalal Street as a viable exit avenue. However, venture investment discipline requires underwriting specific unit economics, growth trajectories, and valuation multiples derived from official DRHP disclosures. Without company-specific financial data, committing capital to late-stage entries violates fundamental VC risk management.",
-        "how_to_present": "Structure your VCIC presentation using a clear investment memo framework: 1) Executive Summary & Macro Context (Highlighting the 18 IPOs on Dalal Street as proof of market liquidity), 2) Portfolio Construction Lens (Explain how exit valuations on Dalal Street impact fund target ownership and reserve sizing), 3) Data Gaps & Diligence Plan (Identify critical missing information such as profit margins and valuation multiples), and 4) Definitive Next Steps (State what specific DRHP filings must be analyzed before making a investment decision).",
+        "sample_recommendation": "I would keep this on the diligence list, not recommend an unconditional investment from the announcement alone.",
+        "how_to_present": "Start with the customer problem and market; explain the business model; show growth and unit economics; state valuation and ownership; present upside, downside and the decision.",
         "follow_up_questions": [
-          "How do average post-IPO trading multiples on Dalal Street for Indian tech startups compare to pre-IPO venture round valuations?",
-          "What reserve ratio does your fund maintain for follow-on participation in late-stage pre-IPO rounds versus initial early-stage investments?",
-          "How do post-listing lock-up periods in India (SEBI regulations) affect a fund's DPI timeline and distribution strategy to LPs?"
+          "What is the strongest evidence of repeat demand?",
+          "What is the fully diluted ownership at this price?",
+          "What milestone will this capital finance?"
         ]
       },
-      "ai_note": "This exercise relies solely on the provided headline and RSS excerpt from Inc42 regarding the 18 Indian startup IPOs in 2025. No external private fund metrics, unreferenced company data, or invented financial figures were used. All non-disclosed data points are explicitly marked, and all figures in the portfolio construction worked example are explicitly tagged as hypothetical."
+      "ai_note": "Basic rule-based teaching template. Add the optional Gemini API secret to generate a company-specific analysis."
     },
-    "region_focus": "India",
+    "region_focus": "Global",
     "reading_time_minutes": 15
   },
-  "concept_rotation_index": 4,
+  "concept_rotation_index": 5,
   "editor_note": "One story is selected for a focused 15-minute case study. Deal details not present in the supplied RSS excerpt are marked as unknown; possible investor rationale is a hypothesis, not a reported fact."
 }
