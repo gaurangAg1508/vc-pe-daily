@@ -1,34 +1,35 @@
 {
-  "date": "2026-11-30",
-  "generated_at": "2026-11-30T12:14:03.219410+08:00",
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T19:47:13.435026+08:00",
   "timezone": "Asia/Singapore",
   "title": "VC & PE Daily",
   "subtitle": "One deal. One investor lens. Fifteen minutes of learning.",
   "sources_checked": 15,
-  "candidate_count": 32,
+  "candidate_count": 65,
   "sources_with_errors": [
     "Entrackr: HTTPError: HTTP Error 404: Not Found",
     "Tech.eu: HTTPError: HTTP Error 403: Forbidden",
+    "EU-Startups: HTTPError: HTTP Error 403: Forbidden",
     "Tech in Asia: HTTPError: HTTP Error 403: Forbidden",
     "KrASIA: HTTPError: HTTP Error 404: Not Found",
     "a16z: HTTPError: HTTP Error 404: Not Found"
   ],
   "case_study": {
     "story": {
-      "title": "Profitable French startup Korben raises €10.2 million to give Europe control over its robots’ brains",
-      "url": "https://www.eu-startups.com/2026/11/profitable-french-startup-korben-raises-e10-2-million-to-give-europe-control-over-its-robots-brains/",
-      "summary": "Korben, a Paris-based robotics software and AI platform publisher for service robots, has raised €10.2 million in Seed funding at a €36.2 million valuation. The round brings together Tiresias Angels, BPIFrance and two private banks. TIRESIAS Angels, the investor club led by founder Thierry Andrieux, provided most of the funds, while BPIFrance contributed €2 million, […] The post Profitable French startup Korben raises €10.2 million to give Europe control over its robots’ brains appeared first on EU-Startups .",
-      "source": "EU-Startups",
-      "region": "Global",
-      "published_at": "2026-11-27T10:18:05+00:00"
+      "title": "NeuralGarage Raises $3 Mn To Take Its AI Video Models To Global Studios",
+      "url": "https://inc42.com/buzz/neuralgarage-raises-3-mn-to-take-its-ai-video-models-to-global-studios/",
+      "summary": "Generative AI startup NeuralGarage has raised $3 Mn (about ₹27.5 Cr) in a Series A funding round led by Navam…",
+      "source": "Inc42",
+      "region": "India",
+      "published_at": "2026-12-01T05:30:59+00:00"
     },
     "analysis": {
-      "company_at_a_glance": "The selected story concerns Profitable French startup Korben. The RSS excerpt is a starting point, not a full company profile.",
-      "what_happened": "Korben, a Paris-based robotics software and AI platform publisher for service robots, has raised €10.2 million in Seed funding at a €36.2 million valuation. The round brings together Tiresias Angels, BPIFrance and two private banks. TIRESIAS Angels, the investor club led by founder Thierry Andrieux, provided most of the funds, while BPIFrance contributed €2 million, […] The post Profitable French startup Korben raises €10.2 million to give Europe control over its robots’ brains appeared first on EU-Startups .",
+      "company_at_a_glance": "The selected story concerns NeuralGarage Raises $3 Mn To Take Its AI Video Models To Global Studios. The RSS excerpt is a starting point, not a full company profile.",
+      "what_happened": "Generative AI startup NeuralGarage has raised $3 Mn (about ₹27.5 Cr) in a Series A funding round led by Navam…",
       "deal_facts": [
         {
           "label": "Company",
-          "value": "Profitable French startup Korben"
+          "value": "NeuralGarage Raises $3 Mn To Take Its AI Video Models To Global Studios"
         },
         {
           "label": "Deal type",
@@ -116,11 +117,11 @@
         }
       ],
       "concept_lesson": {
-        "name": "Due diligence",
-        "definition": "Due diligence is the process of testing whether a company's claims, economics, team, market and risks support the proposed investment decision and price.",
-        "formula": "Organise diligence into market, product, customers, competition, financials, team, legal/regulatory and transaction terms. For each claim, identify evidence, owner and unresolved risk.",
+        "name": "Pre-money vs post-money valuation",
+        "definition": "Pre-money valuation is what the company is worth immediately before new investment. Post-money valuation is the value immediately after the investment.",
+        "formula": "Post-money = Pre-money + New investment. Investor ownership = Investment / Post-money.",
         "connection_to_deal": "The excerpt does not disclose enough transaction detail to calculate this concept for the selected company. Use the clearly labelled illustration to learn the mechanics, then plug in verified deal terms if the article reports them.",
-        "worked_example": "Illustrative example: rather than accepting 'high retention', request cohort retention by month, customer segment, gross revenue retention and net revenue retention, then reconcile the figures to source data.",
+        "worked_example": "Illustrative example: a $4m investment at a $16m pre-money valuation gives a $20m post-money valuation and 20% ownership. These numbers are not facts about today's company.",
         "takeaway": "Separate a company's operating quality from the price and terms at which you invest."
       },
       "vcic": {
@@ -134,9 +135,9 @@
       },
       "ai_note": "Basic rule-based teaching template. Add the optional Gemini API secret to generate a company-specific analysis."
     },
-    "region_focus": "Global",
+    "region_focus": "India",
     "reading_time_minutes": 15
   },
-  "concept_rotation_index": 5,
+  "concept_rotation_index": 0,
   "editor_note": "One story is selected for a focused 15-minute case study. Deal details not present in the supplied RSS excerpt are marked as unknown; possible investor rationale is a hypothesis, not a reported fact."
 }
