@@ -1,161 +1,142 @@
 {
-  "date": "2026-12-03",
-  "generated_at": "2026-12-03T02:13:30.929992+08:00",
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T06:06:37.226856+08:00",
   "timezone": "Asia/Singapore",
   "title": "VC & PE Daily",
   "subtitle": "One deal. One investor lens. Fifteen minutes of learning.",
   "sources_checked": 15,
-  "candidate_count": 57,
+  "candidate_count": 61,
   "sources_with_errors": [
     "Entrackr: HTTPError: HTTP Error 404: Not Found",
     "Tech.eu: HTTPError: HTTP Error 403: Forbidden",
-    "EU-Startups: HTTPError: HTTP Error 403: Forbidden",
     "Tech in Asia: HTTPError: HTTP Error 403: Forbidden",
     "KrASIA: HTTPError: HTTP Error 404: Not Found",
     "a16z: HTTPError: HTTP Error 404: Not Found"
   ],
   "case_study": {
     "story": {
-      "title": "HandyPanda raises Rs 7.5 Cr seed funding led by Stargazer Fund",
-      "url": "https://yourstory.com/2026/12/handypanda-raises-rs-75-cr-seed-funding-led-by-stargazer-fund",
-      "summary": "IIT Delhi-founded HandyPanda has raised Rs 7.5 crore in a seed round led by Stargazer Fund, taking its total funding to $1 million as it expands its construction materials quick commerce platform.",
-      "source": "YourStory",
-      "region": "India",
-      "published_at": "2026-12-02T13:08:12+00:00"
+      "title": "Cybersecurity unicorn Aikido Security raises €342 million at a €3.6 billion valuation",
+      "url": "https://www.eu-startups.com/2026/12/belgian-cybersecurity-unicorn-aikido-security-raises-e342-million-at-a-e3-6-billion-valuation/",
+      "summary": "Aikido Security, a Belgian cybersecurity startup, has raised €342 million ($370 million) in Series C funding at a €3.6 billion ($4 billion) valuation – allegedly making it Europe’s most valuable private cybersecurity company. The pre-emptive round was led by existing investor PSG Equity, quadrupling Aikido’s valuation since its Series B earlier this year. Participation came […] The post Cybersecurity unicorn Aikido Security raises €342 million at a €3.6 billion valuation appeared first on EU-Startups .",
+      "source": "EU-Startups",
+      "region": "Global",
+      "published_at": "2026-12-03T08:53:47+00:00"
     },
     "analysis": {
-      "company_at_a_glance": "HandyPanda is an IIT Delhi-founded technology start-up building a quick-commerce platform dedicated to supplying construction materials rapidly to builders and contractors in India.",
-      "what_happened": "HandyPanda raised Rs 7.5 crore in a seed funding round led by Stargazer Fund, bringing its total cumulative funding to $1 million. The company plans to use the new capital to expand its construction materials quick commerce platform across India. Source: YourStory (https://yourstory.com/2026/12/handypanda-raises-rs-75-cr-seed-funding-led-by-stargazer-fund).",
+      "company_at_a_glance": "The selected story concerns Cybersecurity unicorn Aikido Security. The RSS excerpt is a starting point, not a full company profile.",
+      "what_happened": "Aikido Security, a Belgian cybersecurity startup, has raised €342 million ($370 million) in Series C funding at a €3.6 billion ($4 billion) valuation – allegedly making it Europe’s most valuable private cybersecurity company. The pre-emptive round was led by existing investor PSG Equity, quadrupling Aikido’s valuation since its Series B earlier this year. Participation came […] The post Cybersecurity unicorn Aikido Security raises €342 million at a €3.6 billion valuation appeared first on EU-Startups .",
       "deal_facts": [
         {
-          "label": "Company Name",
-          "value": "HandyPanda"
+          "label": "Company",
+          "value": "Cybersecurity unicorn Aikido Security"
         },
         {
-          "label": "Founding Team Background",
-          "value": "IIT Delhi-founded"
+          "label": "Deal type",
+          "value": "Not confirmed from the available RSS excerpt"
         },
         {
-          "label": "Funding Stage",
-          "value": "Seed Round"
+          "label": "Amount raised / deal value",
+          "value": "Not reported in the available RSS excerpt"
         },
         {
-          "label": "Round Size",
-          "value": "Rs 7.5 crore (approx. $900,000 USD)"
+          "label": "Valuation",
+          "value": "Not reported in the available RSS excerpt"
         },
         {
-          "label": "Lead Investor",
-          "value": "Stargazer Fund"
-        },
-        {
-          "label": "Total Cumulative Funding",
-          "value": "$1 million"
-        },
-        {
-          "label": "Post-Money Valuation",
-          "value": "Not disclosed in the supplied article excerpt (critical to determine investor equity stake and hurdle rate returns)."
-        },
-        {
-          "label": "Revenue & Financial Growth Metrics",
-          "value": "Not disclosed in the supplied article excerpt (essential for determining run-rate, gross margin, and capital efficiency)."
-        },
-        {
-          "label": "Target Sector / Product Focus",
-          "value": "Construction materials quick commerce platform"
-        },
-        {
-          "label": "Geographic Region",
-          "value": "India"
+          "label": "Investors",
+          "value": "Verify in the original article"
         }
       ],
       "business_model": {
-        "plain_english": "HandyPanda operates a digital marketplace and fulfillment network delivering building supplies to construction sites on short notice, applying micro-fulfillment and rapid logistics principles to an industry traditionally burdened by slow deliveries and fragmented supply chains.",
-        "customer": "Construction contractors, commercial builders, interior renovators, and tradespeople requiring fast replenishment of construction materials. (Note: Specific breakdown between B2B contractors and retail consumers is Not disclosed in the supplied article excerpt).",
-        "revenue_engine": "Likely earns a markup on construction supplies sold, platform transaction commissions from manufacturers/distributors, or logistics fees for expedited delivery. (Note: The exact monetization mechanics are Not disclosed in the supplied article excerpt).",
+        "plain_english": "The available headline and excerpt do not contain enough information to describe the company's full business model reliably.",
+        "customer": "Not established from the available excerpt",
+        "revenue_engine": "Not established from the available excerpt",
         "unit_economics_to_check": [
-          "Average Order Value (AOV) vs. heavy-goods fulfillment and last-mile delivery costs.",
-          "Gross margin percentage after distributor discounts and procurement costs.",
-          "Customer Acquisition Cost (CAC) compared to contractor Customer Lifetime Value (LTV).",
-          "Cohort repeat purchase rate among active construction job sites.",
-          "Working capital holding costs and inventory turnover days."
+          "Gross margin",
+          "Customer acquisition cost (CAC)",
+          "Retention / repeat purchase",
+          "Contribution margin"
         ]
       },
       "why_now": [
-        "Possible investor rationale hypothesis: Indian construction supply chains are notoriously fragmented, meaning quick-commerce micro-fulfillment can drastically reduce costly job-site downtime for contractors.",
-        "Possible investor rationale hypothesis: Quick-commerce logistics playbooks successfully validated in B2C grocery are expanding into high-value B2B verticals where speed commands pricing power.",
-        "Possible investor rationale hypothesis: The IIT Delhi founder pedigree indicates high technical and analytical capability to solve complex routing, inventory management, and heavy-freight last-mile logistics."
+        "The company may need capital to reach its next operating milestone, but the use of proceeds needs to be verified.",
+        "Investors may be backing a market opportunity or evidence of traction; the excerpt alone cannot establish which factor drove the decision."
       ],
       "investor_view": {
-        "verdict": "Not yet; conditional interest.",
-        "thesis": "HandyPanda addresses a huge structural inefficiency in India's construction supply chain. If rapid delivery allows them to capture pricing power and achieve high repeat orders from contractors, the market opportunity is vast. However, because valuation, revenues, and fulfillment economics are missing, an investment commitment cannot be justified today.",
+        "verdict": "Do not make an investment decision yet — conditional interest only",
+        "thesis": "The story is worth investigating, but a funding announcement is not evidence by itself that the company is a good investment. The thesis depends on market size, differentiated product, repeatable growth and a price that leaves room for returns.",
         "reasons_to_be_interested": [
-          "Technical pedigree: Founded by IIT Delhi alumni, signaling technical capability in solving complex logistical problems.",
-          "Large market opportunity: India's construction sector is massive, expanding rapidly, and historically underserved by modern tech-enabled logistics.",
-          "Value proposition: Delivering materials quickly prevents expensive workforce downtime on job sites, potentially enabling higher delivery fees or gross margins."
+          "The company has attracted financing or deal attention (verify the transaction details).",
+          "The sector may offer a meaningful market opportunity (validate using independent market data)."
         ],
         "what_must_be_true": [
-          "Unit economics must show positive contribution margin per order after accounting for heavy-goods transport costs.",
-          "Post-money valuation for this seed round must leave sufficient headroom to generate a 10x+ MOIC at exit.",
-          "Contractor retention rates must demonstrate true platform stickiness rather than reliance on price discounting."
+          "Customers have a painful problem and are willing to pay.",
+          "Growth is repeatable and does not depend on uneconomic customer acquisition.",
+          "The company has a defensible advantage.",
+          "The entry valuation allows an attractive return under realistic exit assumptions."
         ]
       },
       "risks": [
         {
-          "risk": "Unfavorable unit economics from heavy last-mile transport",
-          "why_it_matters": "Unlike lightweight grocery items, construction supplies are heavy and bulky. Transport expenses can easily exceed gross margins, leading to negative unit economics.",
-          "how_to_test": "Audit historical order data to review the net contribution margin per delivery across different product weight classes."
+          "risk": "Weak product-market fit",
+          "why_it_matters": "Headline growth can hide poor retention or one-off demand.",
+          "how_to_test": "Review customer cohorts, repeat rates, churn and reference calls."
         },
         {
-          "risk": "High working capital drag and inventory risk",
-          "why_it_matters": "Holding heavy materials in micro-fulfillment centers requires capital, risking quick exhaustion of seed funds if turnover is slow.",
-          "how_to_test": "Review inventory turnover metrics, consignment arrangements with suppliers, and current cash burn rate."
+          "risk": "Unattractive unit economics",
+          "why_it_matters": "A fast-growing business can destroy value if each incremental customer loses money.",
+          "how_to_test": "Review CAC, gross margin, payback period and contribution margin by cohort."
         },
         {
-          "risk": "Customer price sensitivity and low retention post-subsidy",
-          "why_it_matters": "Contractors are cost-conscious; if order volume is driven by promotional discounts, churn will spike once prices normalize.",
-          "how_to_test": "Perform cohort analysis on non-discounted customer cohorts to track natural 30-day and 90-day repeat purchase rates."
+          "risk": "Valuation and dilution",
+          "why_it_matters": "Even a strong company can be a poor investment if the entry price is too high or future funding dilutes ownership.",
+          "how_to_test": "Obtain the cap table, valuation, share class and fully diluted ownership schedule."
         }
       ],
       "diligence": [
         {
-          "request": "Full Cap Table and Seed Round Valuation Terms",
-          "why": "Not disclosed in the supplied article excerpt; required to calculate equity ownership percentage and compute target exit multiples."
+          "request": "Monthly revenue, growth and gross margin for the last 24 months.",
+          "why": "Tests growth quality and whether scale is improving economics."
         },
         {
-          "request": "Unit Economic Breakdown (AOV, Delivery Cost per Order, Gross Margin)",
-          "why": "Not disclosed in the supplied article excerpt; essential to confirm whether quick-commerce logistics are economically viable for heavy goods."
+          "request": "Customer cohorts, churn, repeat purchase and top-customer concentration.",
+          "why": "Tests whether demand is durable rather than one-off."
         },
         {
-          "request": "Historical Financial Statements & Monthly Cash Burn Rate",
-          "why": "Not disclosed in the supplied article excerpt; necessary to assess runway length and future dilutive capital requirements."
+          "request": "CAC, payback period, contribution margin and channel-level acquisition costs.",
+          "why": "Tests whether growth can be scaled profitably."
         },
         {
-          "request": "Customer Cohort Retention & Concentration Reports",
-          "why": "Not disclosed in the supplied article excerpt; verifies whether revenue growth is organic and diversified across multiple general contractors."
+          "request": "Current cap table, round valuation, security type, liquidation preference and pro-rata rights.",
+          "why": "Shows ownership, dilution and downside protection."
+        },
+        {
+          "request": "Use of proceeds, monthly burn, runway and milestones for the next 18–24 months.",
+          "why": "Tests whether the capital raised is enough to reach a value-creating milestone."
         }
       ],
       "concept_lesson": {
-        "name": "IRR (Internal Rate of Return) vs. MOIC (Multiple on Invested Capital)",
-        "definition": "MOIC (Multiple on Invested Capital) measures total money returned relative to total money invested, completely ignoring time. IRR (Internal Rate of Return) measures the annualized effective rate of return earned on invested capital, making it highly sensitive to how fast the cash flows back to investors.",
-        "formula": "MOIC = Total Cash Returned / Total Cash Invested. For a single investment and single exit: IRR = (Exit Value / Investment Value)^(1 / Holding Period in Years) - 1.",
-        "connection_to_deal": "Stargazer Fund's actual expected IRR and MOIC for HandyPanda cannot be calculated because the entry valuation, exit price, and holding period are Not disclosed in the supplied article excerpt. The mathematical model below illustrates how time horizon impacts IRR given an identical MOIC.",
-        "worked_example": "Consider Stargazer Fund investing in HandyPanda's seed round:\n- Seed Investment: Rs 7.5 Crore [Reported round size].\n- Post-Money Valuation: Rs 30 Crore [Hypothetical].\n- Stargazer Equity Ownership: 25% [Hypothetical].\n\nSCENARIO A (Fast 3-Year Exit):\n- Exit Valuation after 3 years [Hypothetical]: Rs 300 Crore [Hypothetical].\n- Stargazer Payout (25% share): Rs 75 Crore [Hypothetical].\n- MOIC = Rs 75 Cr / Rs 7.5 Cr = 10.0x [Hypothetical].\n- IRR = (75 / 7.5)^(1/3) - 1 = (10)^(0.3333) - 1 = 115.4% [Hypothetical].\n\nSCENARIO B (Slow 10-Year Exit):\n- Exit Valuation after 10 years [Hypothetical]: Rs 300 Crore [Hypothetical].\n- Stargazer Payout (25% share): Rs 75 Crore [Hypothetical].\n- MOIC = Rs 75 Cr / Rs 7.5 Cr = 10.0x [Hypothetical].\n- IRR = (75 / 7.5)^(1/10) - 1 = (10)^(0.10) - 1 = 25.9% [Hypothetical].",
-        "takeaway": "While both scenarios generate an identical 10.0x MOIC (returning 10 times the invested money), Scenario A yields an IRR of 115.4% due to rapid capital recycling, whereas Scenario B yields 25.9%. Early-stage VCs need high MOIC to power power-law portfolio returns, but venture fund LPs evaluate fund managers on IRR because rapid distributions allow LPs to reinvest cash elsewhere."
+        "name": "VC/PE fund economics",
+        "definition": "Fund economics explain how investors (LPs) and the fund manager (GP) share costs, fees and profits. Key terms include management fee, carried interest, hurdle and distributions.",
+        "formula": "Simplified carry = Carry rate × Profits eligible for carry, after applying the fund's distribution waterfall and any hurdle or return of capital.",
+        "connection_to_deal": "The excerpt does not disclose enough transaction detail to calculate this concept for the selected company. Use the clearly labelled illustration to learn the mechanics, then plug in verified deal terms if the article reports them.",
+        "worked_example": "Illustrative example: a fund returns $150m on $100m invested, producing $50m gross profit. At a simplified 20% carry with no hurdle or other adjustments, carry would be $10m. Real waterfalls can differ substantially.",
+        "takeaway": "Separate a company's operating quality from the price and terms at which you invest."
       },
       "vcic": {
-        "sample_recommendation": "Recommendation: 'Conditional Interest / Diligence Continuation'. HandyPanda targets a huge addressable construction market in India with strong IIT Delhi technical leadership. However, because entry valuation, cash burn, and net contribution margins per heavy delivery are omitted from disclosed information, we cannot issue a definitive investment check recommendation until detailed unit economics are verified.",
-        "how_to_present": "Structure your pitch to the VCIC Investment Committee in 5 steps: (1) Lead with a firm provisional recommendation and high-level thesis. (2) Outline the core market opportunity and founder edge. (3) Identify the primary operational bottleneck (heavy freight delivery costs vs. margins). (4) Present clear diligence requests focused on valuation and customer retention metrics. (5) Walk through potential return scenarios demonstrating the difference between MOIC and IRR depending on exit timing.",
+        "sample_recommendation": "I would keep this on the diligence list, not recommend an unconditional investment from the announcement alone.",
+        "how_to_present": "Start with the customer problem and market; explain the business model; show growth and unit economics; state valuation and ownership; present upside, downside and the decision.",
         "follow_up_questions": [
-          "What is your current contribution margin per order after deducting third-party fleet logistics and warehouse handling costs?",
-          "What pre-money valuation and equity dilution were agreed upon in this Rs 7.5 crore seed round led by Stargazer Fund?",
-          "How do contractor order frequency and volume retention behave after 6 months on the platform without promotional subsidies?"
+          "What is the strongest evidence of repeat demand?",
+          "What is the fully diluted ownership at this price?",
+          "What milestone will this capital finance?"
         ]
       },
-      "ai_note": "This case study was generated by an AI assistant structured as a venture capital analyst trainer. It strictly uses facts from the provided article excerpt, explicitly marks all missing financial and operational variables as 'Not disclosed in the supplied article excerpt', and uses hypothetical modeling solely for educational concept demonstration."
+      "ai_note": "Basic rule-based teaching template. Add the optional Gemini API secret to generate a company-specific analysis."
     },
-    "region_focus": "India",
+    "region_focus": "Global",
     "reading_time_minutes": 15
   },
-  "concept_rotation_index": 2,
+  "concept_rotation_index": 3,
   "editor_note": "One story is selected for a focused 15-minute case study. Deal details not present in the supplied RSS excerpt are marked as unknown; possible investor rationale is a hypothesis, not a reported fact."
 }
