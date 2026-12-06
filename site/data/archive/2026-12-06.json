@@ -1,0 +1,130 @@
+{
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T11:56:15.367206+08:00",
+  "timezone": "Asia/Singapore",
+  "title": "VC & PE Daily",
+  "subtitle": "One deal. One investor lens. Fifteen minutes of learning.",
+  "sources_checked": 15,
+  "candidate_count": 56,
+  "sources_with_errors": [
+    "Entrackr: HTTPError: HTTP Error 404: Not Found",
+    "Tech.eu: HTTPError: HTTP Error 403: Forbidden",
+    "EU-Startups: HTTPError: HTTP Error 403: Forbidden",
+    "Tech in Asia: HTTPError: HTTP Error 403: Forbidden",
+    "KrASIA: HTTPError: HTTP Error 404: Not Found",
+    "a16z: HTTPError: HTTP Error 404: Not Found"
+  ],
+  "case_study": {
+    "story": {
+      "title": "Ministry of SMEs and Startups to Hold 'K-Venture Investment Connect' on Dec. 8-9 - 아시아경제",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1mWF9rZWhtMnZvSzZJczhDcnIwa05pQkh4VDcxcW5reTJVU3oxcnJCT0phYWVUa0N2Wm93b0pRZXBJNTdwM0t3MUViR0RWOWZtMWFsR1lkM25oemI5dmI0dmllLUlMUW9pODdpWjN1X005NUhB?oc=5",
+      "summary": "Ministry of SMEs and Startups to Hold 'K-Venture Investment Connect' on Dec. 8-9 아시아경제",
+      "source": "아시아경제",
+      "region": "Global",
+      "published_at": "2026-12-06T03:00:00+00:00"
+    },
+    "analysis": {
+      "company_at_a_glance": "The event featured in the excerpt is 'K-Venture Investment Connect,' organized by South Korea's Ministry of SMEs and Startups. Rather than a single startup, this is a government-sponsored venture matchmaking and investment showcase event designed to connect South Korean startups and small-to-medium enterprises (SMEs) with institutional investors, venture capital (VC) firms, and cross-border partners.",
+      "what_happened": "According to a report by Asia Business Daily (아시아경제) published on December 6, 2026, the South Korean Ministry of SMEs and Startups announced it will host the 'K-Venture Investment Connect' event on December 8-9, 2026. The announcement highlights ongoing state-level efforts to facilitate venture capital dealmaking, foster networking between entrepreneurs and capital providers, and boost equity investment into the Korean startup ecosystem.",
+      "deal_facts": [
+        {
+          "label": "Event / Host Entity",
+          "value": "Ministry of SMEs and Startups (South Korean Government Body)"
+        },
+        {
+          "label": "Event Name",
+          "value": "K-Venture Investment Connect"
+        },
+        {
+          "label": "Event Dates",
+          "value": "December 8-9, 2026"
+        },
+        {
+          "label": "Participating Startups / Target Pitchers",
+          "value": "Not disclosed in the supplied article excerpt. Essential for evaluating individual deal flow quality and sector focus."
+        },
+        {
+          "label": "Participating Investors / VC Funds",
+          "value": "Not disclosed in the supplied article excerpt. Critical to understand investor syndicate depth and follow-on capital availability."
+        },
+        {
+          "label": "Aggregate Deal Capital / Target Investment Size",
+          "value": "Not disclosed in the supplied article excerpt. Necessary for assessing total liquidity being deployed into participating startups."
+        },
+        {
+          "label": "Valuation and Security Types Offered",
+          "value": "Not disclosed in the supplied article excerpt. Must be evaluated per participating company during formal diligence."
+        }
+      ],
+      "business_model": {
+        "plain_english": "Because 'K-Venture Investment Connect' is a government-sponsored investor convention and startup pitch event rather than a commercial enterprise, its core operation revolves around market curation: convening vetted high-growth technology companies and connecting them with domestic and international private equity (PE) and venture capital (VC) funds to accelerate capital formation.",
+        "customer": "The primary beneficiaries are early-to-growth-stage startups seeking equity funding (sell-side) and institutional venture investors seeking proprietary or curated deal flow (buy-side).",
+        "revenue_engine": "Government initiative/budget-funded program. Specific commercial models (e.g., event sponsorship, ticket sales, or coinvestment matching funds) are not disclosed in the supplied article excerpt.",
+        "unit_economics_to_check": [
+          "Cost per deal closed: Total government/event budget divided by the number of completed venture equity financing rounds resulting from the event. (Not disclosed in the supplied article excerpt)",
+          "Capital catalytic ratio: Total private capital invested per dollar of public administrative event spending. (Not disclosed in the supplied article excerpt)",
+          "Participating startup survival rate: The percentage of featured startups that secure follow-on financing within 12-18 months. (Not disclosed in the supplied article excerpt)"
+        ]
+      },
+      "why_now": [
+        "Possible investor rationale hypothesis 1: Publicly backed venture showcases provide institutional investors with consolidated access to pre-screened, policy-aligned startups in priority technology sectors (e.g., deeptech, AI, semiconductors, bio-health).",
+        "Possible investor rationale hypothesis 2: Participating in government-led initiatives allows private VC funds to leverage potential state co-investment programs (such as Korea's Fund of Funds / Korea Venture Investment Corp), de-risking early-stage equity checks.",
+        "Possible investor rationale hypothesis 3: Year-end investment events (December 8-9) serve as a critical catalyst for fund managers aiming to finalize annual deployment targets or establish pipeline momentum for Q1 fundraising and deal origination."
+      ],
+      "investor_view": {
+        "verdict": "Conditional interest / Insufficient facts to recommend equity investment in specific showcase startups.",
+        "thesis": "While government-hosted events offer a rich sourcing pipeline of innovative South Korean startups, institutional VCs cannot issue term sheets based on event participation alone. Investors should view 'K-Venture Investment Connect' as a top-of-funnel origination opportunity and perform rigorous, company-specific due diligence before deploying capital.",
+        "reasons_to_be_interested": [
+          "Access to government-curated technology founders with potential regulatory tailwinds and public grant support.",
+          "Opportunity to identify early-stage Korean startups looking for international expansion and syndicate partners.",
+          "Potential for favorable coinvestment matching or state-backed risk-sharing mechanisms."
+        ],
+        "what_must_be_true": [
+          "Participating companies must present verifiable commercial traction, proprietary IP, and defensible technology rather than relying solely on government subsidies.",
+          "Unit economics (CAC, LTV, gross margins) must demonstrate clear paths to profitability and venture-scale growth.",
+          "Legal and governance diligence must confirm clean cap tables, unencumbered intellectual property rights, and transparent cross-border governance structures."
+        ]
+      },
+      "risks": [
+        "Risk: Policy dependence / Subsidy bias - Companies selected for government showcases may rely heavily on public non-dilutive grants rather than organic commercial revenue.",
+        "Why it matters: Subsidized growth can mask weak product-market fit (PMF) and unsustainable unit economics, leading to rapid burn once public support expires.",
+        "How to test: Audit customer revenue vs. grant income; examine organic customer retention rates, net dollar retention (NDR), and unassisted customer acquisition costs (CAC).",
+        "Risk: Lack of cross-border scalability - Domestic Korean startups may struggle to localize products or adapt go-to-market strategies for global markets.",
+        "Why it matters: A small addressable domestic market caps the ultimate enterprise value exit potential for venture investors seeking 10x+ fund returns.",
+        "How to test: Review international pilot programs, assess global sales leadership capability, and execute expert calls with prospective buyers in target expansion regions.",
+        "Risk: Information asymmetry during brief conference interactions - Pitch events present polished founder narratives that can gloss over operational weaknesses.",
+        "Why it matters: Moving too quickly from a conference pitch to a term sheet without deep diligence leads to mispriced risk and adverse selection.",
+        "How to test: Conduct structured due diligence across all eight core buckets (market, product, customers, competition, financials, team, legal/regulatory, deal terms) before offering a term sheet."
+      ],
+      "diligence": [
+        "Request: Complete historical financial statements (income statement, balance sheet, cash flows) and monthly operating metrics (ARR/MRR, burn rate, runway) for prospective pitch companies. Why: Essential to test baseline financial health, capital efficiency, and true commercial traction; not disclosed in the supplied article excerpt.",
+        "Request: Cap table and ownership structure including options pool, previous funding rounds, and convertible notes. Why: To evaluate founder dilution, option pool adequacy, and potential preference overhangs or governance blockers; not disclosed in the supplied article excerpt.",
+        "Request: Customer references, cohort retention data, and contract terms for top 10 revenue-generating accounts. Why: To verify customer concentration risks, true product-market fit, and actual lifetime value (LTV) dynamics; not disclosed in the supplied article excerpt.",
+        "Request: Intellectual Property (IP) audit report, patent filings, and employee assignment agreements. Why: Ensures the startup owns its core technology free of encumbrances, prior university claims, or co-founder litigation; not disclosed in the supplied article excerpt.",
+        "Request: Detailed breakdown of government grant history, terms, and repayment or royalty obligations. Why: To determine whether past revenue is recurring commercial contract value or non-recurring government aid; not disclosed in the supplied article excerpt."
+      ],
+      "concept_lesson": {
+        "name": "Due Diligence in Venture Capital",
+        "definition": "Due diligence is the systematic, rigorous investigation and verification process used by venture capitalists and private equity investors to evaluate a target company's market opportunity, technology, customer validation, financial health, management team, regulatory compliance, and deal terms prior to issuing a binding investment or releasing funds. Its primary purpose is to test whether the founder's claims and growth projections match reality and justify the proposed entry valuation.",
+        "formula": "Diligence Framework = Audit 8 Core Pillars:\n1. Market (TAM/SAM/SOM, growth rate, tailwinds)\n2. Product & IP (Tech defensibility, roadmap, scalability)\n3. Customer Validation (Cohort retention, LTV/CAC, NPS, references)\n4. Competition (Moat, pricing power, substitute threats)\n5. Financials & Unit Economics (Gross margin, burn rate, runway, revenue quality)\n6. Team (Execution history, background checks, key-person risk)\n7. Legal & Regulatory (Cap table purity, IP assignments, regulatory compliance)\n8. Transaction Terms (Valuation, liquidation preferences, board control, anti-dilution)\n\nVerification Formula: Unresolved Risk = Claimed Value - Verified Evidence.",
+        "connection_to_deal": "At events like 'K-Venture Investment Connect,' investors receive high-level pitch decks and marketing claims. Because the article excerpt discloses zero company-level metrics, financial data, or valuation terms, a VC cannot make an investment decision without launching a comprehensive 8-pillar due diligence process post-event.",
+        "worked_example": "Hypothetical Illustrative Diligence Scenario for a Startup Met at K-Venture Investment Connect:\n\n- Claimed Annual Recurring Revenue (ARR) presented at pitch: $2,000,000 [Hypothetical]\n- Diligence Finding 1 (Financial Audit): $800,000 of reported ARR consists of one-off government research grants [Hypothetical]. Verified Commercial ARR = $1,200,000 [Hypothetical].\n- Diligence Finding 2 (Customer Audit): Annual Customer Churn is 25% per year [Hypothetical], yielding an average customer lifespan of 4 years (1 / 0.25) [Hypothetical].\n- Diligence Finding 3 (Unit Economics Audit): Average Revenue Per Account (ARPA) = $30,000/yr [Hypothetical]; Gross Margin = 70% [Hypothetical]. Customer Lifetime Value (LTV) = ($30,000 * 70%) * 4 years = $84,000 [Hypothetical]. Fully loaded Customer Acquisition Cost (CAC) = $42,000 [Hypothetical]. Verified LTV/CAC Ratio = $84,000 / $42,000 = 2.0x [Hypothetical] (Below the VC benchmark target of 3.0x+).\n\nInvestor Diligence Conclusion: The company's initial claim of a $2M ARR business commanding a 10x ARR valuation ($20M Pre-Money Valuation) [Hypothetical] is invalidated by diligence. The true commercial base is $1.2M ARR with sub-optimal unit economics (2.0x LTV/CAC). The VC adjusts the proposed entry valuation down to $6M Pre-Money [Hypothetical] or declines to invest until LTV/CAC improves above 3.0x.",
+        "takeaway": "Never confuse top-of-funnel pitch enthusiasm with investment readiness. Pitch presentations state best-case hypotheses; due diligence tests those hypotheses against hard data, customer calls, legal documents, and audited unit economics."
+      },
+      "vcic": {
+        "sample_recommendation": "Recommendation: Conditional Pass / Sourcing Pipeline Only. Use the 'K-Venture Investment Connect' event strictly as an origination platform to identify 3-5 high-potential deeptech startups. Do not issue term sheets or commit capital until complete 8-pillar due diligence room data (audited financials, customer references, cap table, IP ownership) is thoroughly analyzed.",
+        "how_to_present": "In a VCIC partner meeting pitch:\n1. State the Source & Context: 'We evaluated deal flow emerging from the Ministry of SMEs and Startups K-Venture Investment Connect event.'\n2. Highlight the Data Gap: 'The initial news and pitch data lack verified financial metrics, valuations, burn rates, and cap table specifics (Not disclosed in the supplied article excerpt).'\n3. Outline the Diligence Plan: Present a clear diligence checklist covering Market, IP, Customer Retention, Unit Economics (LTV/CAC), and Legal/Cap Table structure.\n4. Deliver the Verdict: 'We recommend advancing top-tier startups to Phase 2 Diligence with a hard condition that non-dilutive grant funding must be unbundled from commercial ARR before agreeing on valuation terms.'",
+        "follow_up_questions": [
+          "How do you verify whether a startup's reported ARR represents true recurring commercial revenue versus temporary government grant disbursements?",
+          "What key diligence checks would you perform on a Korean startup to assess its ability to successfully expand into North American or European markets?",
+          "If diligence reveals an LTV/CAC ratio of 2.0x alongside high gross churn, what specific deal terms (e.g., milestone-based tranches, liquidation preference, valuation adjustment) would you insist on inserting into the term sheet?"
+        ]
+      },
+      "ai_note": "This case study was generated strictly using the headline and RSS excerpt of the article provided. All detailed financial metrics, specific startup identities, fund names, valuations, and contract terms were absent from the source text and are explicitly noted as 'Not disclosed in the supplied article excerpt.' All numerical figures inside the worked example are explicitly identified as hypothetical illustrations for educational purposes in alignment with rigorous VC investment analysis standards."
+    },
+    "region_focus": "Global",
+    "reading_time_minutes": 15
+  },
+  "concept_rotation_index": 5,
+  "editor_note": "One story is selected for a focused 15-minute case study. Deal details not present in the supplied RSS excerpt are marked as unknown; possible investor rationale is a hypothesis, not a reported fact."
+}
