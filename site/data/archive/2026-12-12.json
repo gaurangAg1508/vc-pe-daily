@@ -1,0 +1,174 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T20:19:20.273760+08:00",
+  "timezone": "Asia/Singapore",
+  "title": "VC & PE Daily",
+  "subtitle": "One deal. One investor lens. Fifteen minutes of learning.",
+  "sources_checked": 15,
+  "candidate_count": 95,
+  "sources_with_errors": [
+    "Entrackr: HTTPError: HTTP Error 404: Not Found",
+    "EU-Startups: HTTPError: HTTP Error 403: Forbidden",
+    "Tech in Asia: HTTPError: HTTP Error 403: Forbidden",
+    "KrASIA: HTTPError: HTTP Error 404: Not Found",
+    "a16z: HTTPError: HTTP Error 404: Not Found"
+  ],
+  "case_study": {
+    "story": {
+      "title": "Conduct raises $100M at $1.35BN valuation to accelerate enterprise IT transformation",
+      "url": "https://tech.eu/2026/12/10/conduct-raises-100m-at-135bn-valuation-to-accelerate-enterprise-it-transformation/",
+      "summary": "Enterprise IT AI platform Conduct has raised a $100 million Series B at a $1.35 billion post-money valuation, less than six months after its Series A, bringing its funding to over €160 million. ICONIQ...",
+      "source": "Tech.eu",
+      "region": "Global",
+      "published_at": "2026-12-10T13:52:41+00:00"
+    },
+    "analysis": {
+      "company_at_a_glance": "Conduct is an enterprise IT artificial intelligence platform company. To date, the company has accumulated total funding exceeding €160 million (Reported), capped by a recent $100 million Series B round that valued the business at $1.35 billion post-money (Reported). Detailed company history, headcount, geographical headquarters, and specific operational metrics are not disclosed in the supplied article excerpt.",
+      "what_happened": "On December 10, 2026, Tech.eu reported that enterprise IT AI platform Conduct completed a $100 million Series B financing round at a $1.35 billion post-money valuation. Remarkably, this financing comes less than six months after Conduct closed its Series A round, bringing total capital raised to over €160 million. Growth investor ICONIQ was listed among the participating investors (the excerpt cuts off after 'ICONIQ...'). Crucial financial operational details such as revenue, annual recurring revenue (ARR), burning rate, and gross margin are not disclosed in the supplied article excerpt. For full coverage, visit Tech.eu at: https://tech.eu/2026/12/10/conduct-raises-100m-at-135bn-valuation-to-accelerate-enterprise-it-transformation/",
+      "deal_facts": [
+        {
+          "label": "Target Company",
+          "value": "Conduct (Reported)"
+        },
+        {
+          "label": "Funding Round",
+          "value": "Series B (Reported)"
+        },
+        {
+          "label": "Amount Raised",
+          "value": "$100 million (Reported)"
+        },
+        {
+          "label": "Post-Money Valuation",
+          "value": "$1.35 billion (Reported)"
+        },
+        {
+          "label": "Implied Pre-Money Valuation",
+          "value": "$1.25 billion ($1.35B post-money minus $100M capital raised) (Derived/Reported components)"
+        },
+        {
+          "label": "Time Elapsed Since Series A",
+          "value": "Less than 6 months (Reported)"
+        },
+        {
+          "label": "Total Capital Raised to Date",
+          "value": "Over €160 million (Reported)"
+        },
+        {
+          "label": "Disclosed Investors",
+          "value": "ICONIQ (Reported; full list cut off in excerpt)"
+        },
+        {
+          "label": "Annual Recurring Revenue (ARR)",
+          "value": "Not disclosed in the supplied article excerpt. This matters because ARR is the fundamental metric used to evaluate whether a $1.35B software valuation reflects realistic revenue multiples or speculative market hype."
+        },
+        {
+          "label": "Revenue Growth Rate",
+          "value": "Not disclosed in the supplied article excerpt. This matters because a six-month cadence between Series A and B requires exceptional year-over-year revenue velocity to justify unicorn status."
+        },
+        {
+          "label": "Customer Count and ICP",
+          "value": "Not disclosed in the supplied article excerpt. This matters because understanding enterprise adoption breadth and Ideal Customer Profile (ICP) contract values reveals whether growth is driven by pilot programs or core enterprise contracts."
+        }
+      ],
+      "business_model": {
+        "plain_english": "Conduct provides an artificial intelligence platform designed to transform enterprise IT operations, automating complex IT infrastructure management, support workflows, and system administration.",
+        "customer": "Large enterprise organizations and IT departments (CIOs, CTOs, VP of Infrastructure). Specific customer logos and target company sizes are not disclosed in the supplied article excerpt.",
+        "revenue_engine": "Likely operates an Enterprise Software-as-a-Service (SaaS) model with annual or multi-year subscription contracts, potentially combined with usage-based consumption tiers. Exact pricing mechanisms and contract structures are not disclosed in the supplied article excerpt.",
+        "unit_economics_to_check": [
+          "Annual Recurring Revenue (ARR): Not disclosed in the supplied article excerpt; critical for establishing valuation multiples.",
+          "Net Retention Rate (NRR): Not disclosed in the supplied article excerpt; measures customer expansion and product stickiness.",
+          "Customer Acquisition Cost (CAC) Payback Period: Not disclosed in the supplied article excerpt; evaluates sales efficiency.",
+          "Gross Margin %: Not disclosed in the supplied article excerpt; determines if the platform delivers true software margins (>70%) or relies heavily on human-in-the-loop services.",
+          "LTV/CAC Ratio: Not disclosed in the supplied article excerpt; tests long-term unit economic viability."
+        ]
+      },
+      "why_now": [
+        "Possible investor rationale: Enterprise IT legacy systems face immense pressure to modernize, creating urgent demand for AI platforms that can automate workflow execution and decrease ticket resolution times.",
+        "Possible investor rationale: A sub-6-month interval between Series A and Series B suggests hyper-growth signals or aggressive preemptive term sheets from growth equity funds eager to preempt competition.",
+        "Possible investor rationale: Lead investors like ICONIQ specialize in scaling category-defining enterprise software, signaling strong institutional consensus around Conduct's market timing.",
+        "Possible investor rationale: Capitalizing on current AI infrastructure tailwinds allows the company to build a fortress balance sheet exceeding €160M to out-hire and out-market competing startups."
+      ],
+      "investor_view": {
+        "verdict": "Not yet; conditional interest pending detailed due diligence.",
+        "thesis": "Conduct displays top-tier momentum indicators with $100M raised at a $1.35B post-money valuation under six months after Series A, backed by elite growth capital (ICONIQ). However, entering at a $1.35B valuation without verified revenue, NRR, or retention metrics presents extreme valuation risk.",
+        "reasons_to_be_interested": [
+          "Extraordinary fundraising velocity (Series A to B in under 6 months) indicates massive inbound customer traction or competitive buyer tension.",
+          "Validation from blue-chip growth investors like ICONIQ, who possess deep diligence networks across Fortune 500 CIOs.",
+          "Positioned in enterprise IT AI transformation, one of the largest budget categories in enterprise IT spending."
+        ],
+        "what_must_be_true": [
+          "Conduct's current ARR must be at least $35M to $45M (implying a 30x–38x ARR valuation multiple) with forward ARR growth exceeding 150-200% year-over-year.",
+          "Net Retention Rate (NRR) must exceed 130%, proving that existing enterprise clients are expanding their platform usage rapidly.",
+          "Gross margins must exceed 75%, demonstrating proprietary AI automation rather than expensive manual implementation services.",
+          "The product must feature deep integrations into IT service management (ITSM) systems creating high switching costs and defensible moats."
+        ]
+      },
+      "risks": [
+        {
+          "risk": "Valuation Premium / Overcapitalization Risk",
+          "why_it_matters": "A $1.35 billion post-money valuation sets a very high bar for future exit returns. If ARR is low, the company will face severe down-round risk if market multiples compress.",
+          "how_to_test": "Audit audited financial statements and ARR schedules; calculate implied ARR multiple against public enterprise SaaS benchmarks."
+        },
+        {
+          "risk": "Hyperscaler & Incumbent Competition",
+          "why_it_matters": "Established IT Service Management giants (e.g., ServiceNow, Atlassian, Microsoft) are embedding native AI agents, which could commoditize Conduct's standalone offering.",
+          "how_to_test": "Conduct win/loss analysis calls with enterprise CIOs who evaluated Conduct alongside ServiceNow and Microsoft Copilot for Security."
+        },
+        {
+          "risk": "Rapid Capital Burn & Execution Friction",
+          "why_it_matters": "Raising over €160M in less than a year often leads to premature scaling, inefficient hiring, and degraded operational discipline.",
+          "how_to_test": "Review quarterly net burn rate, headcount expansion efficiency, and hiring pipeline quality across key engineering and sales functions."
+        }
+      ],
+      "diligence": [
+        {
+          "request": "Historical and Current ARR Waterfall Schedule (Monthly for last 24 months)",
+          "why": "Verifies true recurring revenue growth rate, new logo acquisition pace, churn rate, and contract expansion metrics."
+        },
+        {
+          "request": "Customer Cohort Retention Matrix (Logo and Net Dollar Retention)",
+          "why": "Determines whether customers stay and expand spend (NRR > 120%) or churn after initial pilot implementations."
+        },
+        {
+          "request": "Complete Customer Reference Contact List (Top 15 accounts + 5 lost deals)",
+          "why": "Direct customer interviews reveal actual platform utility, deployment friction, time-to-value, and displacement of competitors."
+        },
+        {
+          "request": "Cap Table and Liquidation Preference Schedule",
+          "why": "Confirms ownership percentages, dilution, option pools, and seniority structure of the Series B preference vs prior rounds."
+        },
+        {
+          "request": "Technical Architecture & Data Security Audit",
+          "why": "Evaluates proprietary IP, reliance on underlying third-party LLM APIs (e.g., OpenAI, Anthropic), data privacy compliance, and system latency."
+        },
+        {
+          "request": "Detailed Financial Model & 3-Year Operational Plan",
+          "why": "Tests management assumptions on gross margin targets, sales rep productivity, CAC payback periods, and cash runway."
+        }
+      ],
+      "concept_lesson": {
+        "name": "Due Diligence in Venture Capital & Private Equity",
+        "definition": "Due diligence is the rigorous, systematic process of investigating, auditing, and verifying a target company's business claims, financial records, technology, legal standing, team background, and market dynamics before committing investment capital.",
+        "formula": "Diligence Scope = Market Audit + Product/Tech Evaluation + Customer Validation + Financial Audit + Team Background Check + Legal/Regulatory Review + Deal Terms Structuring. For each company claim: Claim Evidence + Audit Owner + Unresolved Risk Matrix = Investment Recommendation.",
+        "connection_to_deal": "In Conduct's deal, headline facts reveal a $100M Series B at a $1.35B post-money valuation raised within 6 months of Series A. Standard due diligence requires testing whether Conduct's underlying financials (ARR, NRR, gross margin) justify a $1.35B price tag, or if the round is driven purely by market momentum.",
+        "worked_example": "Consider a diligence evaluation of Conduct's valuation multiple using a mix of reported facts and hypothetical operational figures:\n\n1. REPORTED FACT: Series B Amount Raised = $100.0 million.\n2. REPORTED FACT: Post-Money Valuation = $1,350.0 million ($1.35 billion).\n3. DERIVED FACT: Implied Pre-Money Valuation = $1,350.0M (Reported Post-Money) - $100.0M (Reported Raise) = $1,250.0 million (Reported components/Derived calculation).\n4. HYPOTHETICAL FACT: Assume Conduct's current ARR is $30.0 million (Hypothetical ARR, as ARR is not disclosed in the article).\n5. HYPOTHETICAL FACT: Assume Conduct's Net Retention Rate (NRR) is 130% (Hypothetical NRR).\n\nValuation Multiple Calculation:\n• Implied ARR Multiple (Post-Money) = $1,350.0M (Reported Post-Money Valuation) / $30.0M (Hypothetical ARR) = 45.0x ARR (Hypothetical multiple based on hypothetical ARR).\n• Implied ARR Multiple (Pre-Money) = $1,250.0M (Implied Pre-Money Valuation) / $30.0M (Hypothetical ARR) = 41.7x ARR (Hypothetical multiple).\n\nDiligence Analysis of Example:\nA 45.0x post-money ARR multiple is at the top decile of enterprise SaaS valuations. If diligence reveals that actual ARR is only $15.0 million (Hypothetical alternative ARR), the post-money multiple surges to 90.0x ARR ($1,350.0M / $15.0M), indicating extreme valuation risk unless forward growth exceeds 300% (Hypothetical growth rate). Conversely, if diligence proves ARR is $50.0 million (Hypothetical alternative ARR), the multiple becomes 27.0x ARR ($1,350.0M / $50.0M), which is far more defensible for hyper-growth enterprise AI software.",
+        "takeaway": "Never mistake headline valuation and rapid funding rounds for underlying financial health. Due diligence systematically converts marketing hype and high-profile investor signal into hard metrics (ARR, NRR, CAC payback, margins) to protect investors from overpaying during hype cycles."
+      },
+      "vcic": {
+        "sample_recommendation": "Recommendation: Conditional Pass / Diligence Hold on Conduct's $100M Series B at $1.35B Post-Money Valuation.\n\nWhile Conduct demonstrates extraordinary signaling with a sub-6-month Series A-to-B jump and backing from ICONIQ, the $1.35B post-money valuation demands exceptional metrics. We recommend proceeding to confirmatory diligence only if management provides verifiable proof of: (1) Current ARR ≥ $35M (implying ≤38.5x post-money multiple), (2) NRR ≥ 130%, and (3) Gross Margins ≥ 75%. If ARR is below $25M, we recommend passing due to adverse risk-reward asymmetric downside.",
+        "how_to_present": "In your VCIC pitch presentation, lead with valuation discipline: First, acknowledge the strong top-line market signals (ICONIQ participation, rapid raise cadence, enterprise IT AI sector). Second, immediately highlight that key operational metrics (ARR, NRR, gross margin) are undisclosed in the press release and represent primary deal risks. Third, present your 8-part diligence framework showing exactly which 5 customer calls and financial audits you will run during the 48-hour diligence phase to validate the $1.35B price tag.",
+        "follow_up_questions": [
+          "Partner Question: 'Conduct raised $100M less than 6 months after its Series A. Is this rapid timeline a signal of incredible customer pull or aggressive investor fear of missing out (FOMO)? How will you test this in diligence?'",
+          "Partner Question: 'If Conduct's ARR is disclosed in diligence as $20M, implying a 67.5x post-money multiple, what specific terms (e.g., liquidation preferences, anti-dilution provisions) would you demand to protect our capital?'",
+          "Partner Question: 'How do you evaluate Conduct's defensibility against incumbent enterprise IT platforms like ServiceNow or Microsoft that already hold deep enterprise workflows?'"
+        ]
+      },
+      "ai_note": "Conduct operates directly in the Enterprise IT AI transformation space. In enterprise software diligence, analysts must strictly differentiate between 'thin API wrappers' (companies relying entirely on third-party foundation models without defensible IP) and 'deep enterprise systems of action' that possess proprietary fine-tuned models, private enterprise integrations, and high workflow lock-in."
+    },
+    "region_focus": "Global",
+    "reading_time_minutes": 15
+  },
+  "concept_rotation_index": 5,
+  "editor_note": "One story is selected for a focused 15-minute case study. Deal details not present in the supplied RSS excerpt are marked as unknown; possible investor rationale is a hypothesis, not a reported fact."
+}
