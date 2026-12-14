@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-13",
-  "generated_at": "2026-12-13T17:59:03.023948+08:00",
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T18:44:09.456359+08:00",
   "timezone": "Asia/Singapore",
   "title": "VC & PE Daily",
   "subtitle": "One deal. One investor lens. Fifteen minutes of learning.",
   "sources_checked": 15,
-  "candidate_count": 59,
+  "candidate_count": 72,
   "sources_with_errors": [
     "Entrackr: HTTPError: HTTP Error 404: Not Found",
     "Tech.eu: HTTPError: HTTP Error 403: Forbidden",
@@ -16,20 +16,20 @@
   ],
   "case_study": {
     "story": {
-      "title": "How Basil grew to Rs 80 Cr revenue building a kids’ brand",
-      "url": "https://yourstory.com/2026/12/how-basil-grew-to-rs-80-cr-revenue-building-a-kids-brand",
-      "summary": "In this episode of the Prime Venture Partners Podcast, Basil co-founders Harini Rajagopalan and Mahesh Muraleedharan chat with Brij Bhushan, Managing Partner at Prime Venture Partners, about their Rs 60-crore Series A funding, Rs 80 crore revenue run rate, and 5X growth in a year.",
-      "source": "YourStory",
-      "region": "India",
-      "published_at": "2026-12-13T02:15:00+00:00"
+      "title": "Nabhdrishti Aerospace Raises Rs 77 Cr In Funding Round Led By 35North Ventures - BWDisrupt",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQkdTR0tFUVJvSUNSQUsyakdLSVE2bnZVVDI4YTNuRXFpejFnT2JpLVp5emNRazRvZG9HckJXcHFWYjZVLTZ1cE5WSXpxVWctTHZwQW9LNjAyYnZBdEdjOThYTVdMR201cHI3LTNsVHZHSEFZWWFzY0lzM0tzckFDeTRPM3VxYmJ0TTVTUi10TllJcVlZOWpqaTNkczZlRTJ4akJ3QW05ZzhNWldiekFyV3NjSzlSWERvM3RF?oc=5",
+      "summary": "Nabhdrishti Aerospace Raises Rs 77 Cr In Funding Round Led By 35North Ventures BWDisrupt",
+      "source": "BWDisrupt",
+      "region": "Global",
+      "published_at": "2026-12-14T07:49:37+00:00"
     },
     "analysis": {
-      "company_at_a_glance": "The selected story concerns How Basil grew to Rs 80 Cr revenue building a kids’ brand. The RSS excerpt is a starting point, not a full company profile.",
-      "what_happened": "In this episode of the Prime Venture Partners Podcast, Basil co-founders Harini Rajagopalan and Mahesh Muraleedharan chat with Brij Bhushan, Managing Partner at Prime Venture Partners, about their Rs 60-crore Series A funding, Rs 80 crore revenue run rate, and 5X growth in a year.",
+      "company_at_a_glance": "The selected story concerns Nabhdrishti Aerospace Raises Rs 77 Cr In Funding Round Led By 35North Ventures - BWDisrupt. The RSS excerpt is a starting point, not a full company profile.",
+      "what_happened": "Nabhdrishti Aerospace Raises Rs 77 Cr In Funding Round Led By 35North Ventures BWDisrupt",
       "deal_facts": [
         {
           "label": "Company",
-          "value": "How Basil grew to Rs 80 Cr revenue building a kids’ brand"
+          "value": "Nabhdrishti Aerospace Raises Rs 77 Cr In Funding Round Led By 35North Ventures - BWDisrupt"
         },
         {
           "label": "Deal type",
@@ -117,11 +117,11 @@
         }
       ],
       "concept_lesson": {
-        "name": "Pre-money vs post-money valuation",
-        "definition": "Pre-money valuation is what the company is worth immediately before new investment. Post-money valuation is the value immediately after the investment.",
-        "formula": "Post-money = Pre-money + New investment. Investor ownership = Investment / Post-money.",
+        "name": "Liquidation preference",
+        "definition": "A contractual right that determines how preferred shareholders get paid relative to ordinary shareholders when the company is sold or wound up.",
+        "formula": "For a simple 1x non-participating preference, the investor generally chooses the greater of invested capital or their as-converted share of proceeds, subject to the contract.",
         "connection_to_deal": "The excerpt does not disclose enough transaction detail to calculate this concept for the selected company. Use the clearly labelled illustration to learn the mechanics, then plug in verified deal terms if the article reports them.",
-        "worked_example": "Illustrative example: a $4m investment at a $16m pre-money valuation gives a $20m post-money valuation and 20% ownership. These numbers are not facts about today's company.",
+        "worked_example": "Illustrative example: an investor puts in $5m for 25%. If the company sells for $12m, a 1x non-participating investor compares $5m preference with $3m conversion proceeds and would normally choose $5m. Actual terms and seniority matter.",
         "takeaway": "Separate a company's operating quality from the price and terms at which you invest."
       },
       "vcic": {
@@ -135,9 +135,9 @@
       },
       "ai_note": "Basic rule-based teaching template. Add the optional Gemini API secret to generate a company-specific analysis."
     },
-    "region_focus": "India",
+    "region_focus": "Global",
     "reading_time_minutes": 15
   },
-  "concept_rotation_index": 0,
+  "concept_rotation_index": 1,
   "editor_note": "One story is selected for a focused 15-minute case study. Deal details not present in the supplied RSS excerpt are marked as unknown; possible investor rationale is a hypothesis, not a reported fact."
 }
