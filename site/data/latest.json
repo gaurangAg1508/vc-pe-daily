@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-16",
-  "generated_at": "2026-12-16T18:12:11.400498+08:00",
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T11:14:43.245595+08:00",
   "timezone": "Asia/Singapore",
   "title": "VC & PE Daily",
   "subtitle": "One deal. One investor lens. Fifteen minutes of learning.",
   "sources_checked": 15,
-  "candidate_count": 88,
+  "candidate_count": 82,
   "sources_with_errors": [
     "Entrackr: HTTPError: HTTP Error 404: Not Found",
     "Tech.eu: HTTPError: HTTP Error 403: Forbidden",
@@ -16,20 +16,20 @@
   ],
   "case_study": {
     "story": {
-      "title": "Physical AI Industrial Safety Startup Surepoint Raises Series A From XPLOR Investment - Wowtale",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE42TG8tWDhpdUNUc2x3WndLMTQ2MVRYNEtuNklUc0wyMnJkQ1hYYWk0REpUT21OSjZXcFZyMWFnc1A5eDNnUW1zRndJQlM3aGJaOVd3?oc=5",
-      "summary": "Physical AI Industrial Safety Startup Surepoint Raises Series A From XPLOR Investment Wowtale",
-      "source": "Wowtale",
-      "region": "Global",
-      "published_at": "2026-12-16T09:00:58+00:00"
+      "title": "Deeptech Startup Dynolt Raises $5 Mn To Scale EV Charger Manufacturing",
+      "url": "https://inc42.com/buzz/deeptech-startup-dynolt-raises-5-mn-to-scale-ev-charger-manufacturing/",
+      "summary": "Bengaluru-based power electronics startup Dynolt has raised $5 Mn (about ₹46 Cr) in a Pre-Series A funding round led by…",
+      "source": "Inc42",
+      "region": "India",
+      "published_at": "2026-12-16T07:54:04+00:00"
     },
     "analysis": {
-      "company_at_a_glance": "The selected story concerns Physical AI Industrial Safety Startup Surepoint Raises Series A From XPLOR Investment - Wowtale. The RSS excerpt is a starting point, not a full company profile.",
-      "what_happened": "Physical AI Industrial Safety Startup Surepoint Raises Series A From XPLOR Investment Wowtale",
+      "company_at_a_glance": "The selected story concerns Deeptech Startup Dynolt Raises $5 Mn To Scale EV Charger Manufacturing. The RSS excerpt is a starting point, not a full company profile.",
+      "what_happened": "Bengaluru-based power electronics startup Dynolt has raised $5 Mn (about ₹46 Cr) in a Pre-Series A funding round led by…",
       "deal_facts": [
         {
           "label": "Company",
-          "value": "Physical AI Industrial Safety Startup Surepoint Raises Series A From XPLOR Investment - Wowtale"
+          "value": "Deeptech Startup Dynolt Raises $5 Mn To Scale EV Charger Manufacturing"
         },
         {
           "label": "Deal type",
@@ -117,11 +117,11 @@
         }
       ],
       "concept_lesson": {
-        "name": "VC/PE fund economics",
-        "definition": "Fund economics explain how investors (LPs) and the fund manager (GP) share costs, fees and profits. Key terms include management fee, carried interest, hurdle and distributions.",
-        "formula": "Simplified carry = Carry rate × Profits eligible for carry, after applying the fund's distribution waterfall and any hurdle or return of capital.",
+        "name": "Portfolio construction",
+        "definition": "Portfolio construction is how a fund spreads capital across companies, stages, sectors and geographies while managing concentration, reserves and the possibility that many investments fail.",
+        "formula": "A useful lens is portfolio exposure = Capital invested in a company / Total fund commitments. Ownership targets and reserve needs affect the number of investments a fund can make.",
         "connection_to_deal": "The excerpt does not disclose enough transaction detail to calculate this concept for the selected company. Use the clearly labelled illustration to learn the mechanics, then plug in verified deal terms if the article reports them.",
-        "worked_example": "Illustrative example: a fund returns $150m on $100m invested, producing $50m gross profit. At a simplified 20% carry with no hurdle or other adjustments, carry would be $10m. Real waterfalls can differ substantially.",
+        "worked_example": "Illustrative example: a $100m fund investing $5m initially in a company has 5% of commitments deployed before follow-on reserves and fund expenses. This is not a recommended allocation.",
         "takeaway": "Separate a company's operating quality from the price and terms at which you invest."
       },
       "vcic": {
@@ -135,9 +135,9 @@
       },
       "ai_note": "Basic rule-based teaching template. Add the optional Gemini API secret to generate a company-specific analysis."
     },
-    "region_focus": "Global",
+    "region_focus": "India",
     "reading_time_minutes": 15
   },
-  "concept_rotation_index": 3,
+  "concept_rotation_index": 4,
   "editor_note": "One story is selected for a focused 15-minute case study. Deal details not present in the supplied RSS excerpt are marked as unknown; possible investor rationale is a hypothesis, not a reported fact."
 }
