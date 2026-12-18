@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-17",
-  "generated_at": "2026-12-17T11:14:43.245595+08:00",
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T10:17:57.916670+08:00",
   "timezone": "Asia/Singapore",
   "title": "VC & PE Daily",
   "subtitle": "One deal. One investor lens. Fifteen minutes of learning.",
   "sources_checked": 15,
-  "candidate_count": 82,
+  "candidate_count": 69,
   "sources_with_errors": [
     "Entrackr: HTTPError: HTTP Error 404: Not Found",
     "Tech.eu: HTTPError: HTTP Error 403: Forbidden",
@@ -16,20 +16,20 @@
   ],
   "case_study": {
     "story": {
-      "title": "Deeptech Startup Dynolt Raises $5 Mn To Scale EV Charger Manufacturing",
-      "url": "https://inc42.com/buzz/deeptech-startup-dynolt-raises-5-mn-to-scale-ev-charger-manufacturing/",
-      "summary": "Bengaluru-based power electronics startup Dynolt has raised $5 Mn (about ₹46 Cr) in a Pre-Series A funding round led by…",
-      "source": "Inc42",
-      "region": "India",
-      "published_at": "2026-12-16T07:54:04+00:00"
+      "title": "Orange Collective has a new playbook for AI-native venture capital",
+      "url": "https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital/",
+      "summary": "Focused on proactive diligence, continuous AI-powered research, and early investments, the firm has now raised a new $56 million fund.",
+      "source": "TechCrunch Venture",
+      "region": "Global",
+      "published_at": "2026-12-16T15:15:05+00:00"
     },
     "analysis": {
-      "company_at_a_glance": "The selected story concerns Deeptech Startup Dynolt Raises $5 Mn To Scale EV Charger Manufacturing. The RSS excerpt is a starting point, not a full company profile.",
-      "what_happened": "Bengaluru-based power electronics startup Dynolt has raised $5 Mn (about ₹46 Cr) in a Pre-Series A funding round led by…",
+      "company_at_a_glance": "The selected story concerns Orange Collective has a new playbook for AI-native venture capital. The RSS excerpt is a starting point, not a full company profile.",
+      "what_happened": "Focused on proactive diligence, continuous AI-powered research, and early investments, the firm has now raised a new $56 million fund.",
       "deal_facts": [
         {
           "label": "Company",
-          "value": "Deeptech Startup Dynolt Raises $5 Mn To Scale EV Charger Manufacturing"
+          "value": "Orange Collective has a new playbook for AI-native venture capital"
         },
         {
           "label": "Deal type",
@@ -117,11 +117,11 @@
         }
       ],
       "concept_lesson": {
-        "name": "Portfolio construction",
-        "definition": "Portfolio construction is how a fund spreads capital across companies, stages, sectors and geographies while managing concentration, reserves and the possibility that many investments fail.",
-        "formula": "A useful lens is portfolio exposure = Capital invested in a company / Total fund commitments. Ownership targets and reserve needs affect the number of investments a fund can make.",
+        "name": "Due diligence",
+        "definition": "Due diligence is the process of testing whether a company's claims, economics, team, market and risks support the proposed investment decision and price.",
+        "formula": "Organise diligence into market, product, customers, competition, financials, team, legal/regulatory and transaction terms. For each claim, identify evidence, owner and unresolved risk.",
         "connection_to_deal": "The excerpt does not disclose enough transaction detail to calculate this concept for the selected company. Use the clearly labelled illustration to learn the mechanics, then plug in verified deal terms if the article reports them.",
-        "worked_example": "Illustrative example: a $100m fund investing $5m initially in a company has 5% of commitments deployed before follow-on reserves and fund expenses. This is not a recommended allocation.",
+        "worked_example": "Illustrative example: rather than accepting 'high retention', request cohort retention by month, customer segment, gross revenue retention and net revenue retention, then reconcile the figures to source data.",
         "takeaway": "Separate a company's operating quality from the price and terms at which you invest."
       },
       "vcic": {
@@ -135,9 +135,9 @@
       },
       "ai_note": "Basic rule-based teaching template. Add the optional Gemini API secret to generate a company-specific analysis."
     },
-    "region_focus": "India",
+    "region_focus": "Global",
     "reading_time_minutes": 15
   },
-  "concept_rotation_index": 4,
+  "concept_rotation_index": 5,
   "editor_note": "One story is selected for a focused 15-minute case study. Deal details not present in the supplied RSS excerpt are marked as unknown; possible investor rationale is a hypothesis, not a reported fact."
 }
