@@ -1,34 +1,35 @@
 {
-  "date": "2026-12-20",
-  "generated_at": "2026-12-20T09:55:10.330201+08:00",
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T10:01:29.090585+08:00",
   "timezone": "Asia/Singapore",
   "title": "VC & PE Daily",
   "subtitle": "One deal. One investor lens. Fifteen minutes of learning.",
   "sources_checked": 15,
-  "candidate_count": 76,
+  "candidate_count": 46,
   "sources_with_errors": [
     "Entrackr: HTTPError: HTTP Error 404: Not Found",
     "Tech.eu: HTTPError: HTTP Error 403: Forbidden",
     "Tech in Asia: HTTPError: HTTP Error 403: Forbidden",
     "KrASIA: HTTPError: HTTP Error 404: Not Found",
-    "a16z: HTTPError: HTTP Error 404: Not Found"
+    "a16z: HTTPError: HTTP Error 404: Not Found",
+    "India startup funding (Google News): HTTPError: HTTP Error 429: Too Many Requests"
   ],
   "case_study": {
     "story": {
-      "title": "Swedish marine technology company Candela secures €25 million to tackle urban congestion",
-      "url": "https://www.eu-startups.com/2026/12/swedish-marine-technology-company-candela-secures-e25-million-to-tackle-urban-congestion/",
-      "summary": "Swedish marine technology company Candela, founded in 2014, announced that it has raised €25 million in new funding to scale production of its P-12 electric hydrofoil vessel to meet what the company says is an increase in global demand. With this round, Candela welcomes two new investors, ReOcean Fund, the Monaco-based ocean impact investment fund, […] The post Swedish marine technology company Candela secures €25 million to tackle urban congestion appeared first on EU-Startups .",
-      "source": "EU-Startups",
-      "region": "Global",
-      "published_at": "2026-12-18T10:39:24+00:00"
+      "title": "DPIIT updates loan guarantee scheme for startups, keeps Rs 20 crore cap",
+      "url": "https://yourstory.com/2026/12/dpiit-updates-loan-guarantee-scheme-for-startups-keeps-rs-20-crore-cap",
+      "summary": "DPIIT has revised its startup credit guarantee scheme, retaining coverage of up to Rs 20 crore per borrower to make debt funding more accessible.",
+      "source": "YourStory",
+      "region": "India",
+      "published_at": "2026-12-20T12:00:37+00:00"
     },
     "analysis": {
-      "company_at_a_glance": "The selected story concerns Swedish marine technology company Candela. The RSS excerpt is a starting point, not a full company profile.",
-      "what_happened": "Swedish marine technology company Candela, founded in 2014, announced that it has raised €25 million in new funding to scale production of its P-12 electric hydrofoil vessel to meet what the company says is an increase in global demand. With this round, Candela welcomes two new investors, ReOcean Fund, the Monaco-based ocean impact investment fund, […] The post Swedish marine technology company Candela secures €25 million to tackle urban congestion appeared first on EU-Startups .",
+      "company_at_a_glance": "The selected story concerns DPIIT updates loan guarantee scheme for startups, keeps Rs 20 crore cap. The RSS excerpt is a starting point, not a full company profile.",
+      "what_happened": "DPIIT has revised its startup credit guarantee scheme, retaining coverage of up to Rs 20 crore per borrower to make debt funding more accessible.",
       "deal_facts": [
         {
           "label": "Company",
-          "value": "Swedish marine technology company Candela"
+          "value": "DPIIT updates loan guarantee scheme for startups, keeps Rs 20 crore cap"
         },
         {
           "label": "Deal type",
@@ -116,11 +117,11 @@
         }
       ],
       "concept_lesson": {
-        "name": "Liquidation preference",
-        "definition": "A contractual right that determines how preferred shareholders get paid relative to ordinary shareholders when the company is sold or wound up.",
-        "formula": "For a simple 1x non-participating preference, the investor generally chooses the greater of invested capital or their as-converted share of proceeds, subject to the contract.",
+        "name": "IRR vs MOIC",
+        "definition": "MOIC measures how many times invested capital is returned. IRR measures the annualised rate of return and is sensitive to timing.",
+        "formula": "MOIC = Total cash returned / Total cash invested. For one cash outflow and one inflow, IRR = (Exit value / Investment)^(1 / years) - 1.",
         "connection_to_deal": "The excerpt does not disclose enough transaction detail to calculate this concept for the selected company. Use the clearly labelled illustration to learn the mechanics, then plug in verified deal terms if the article reports them.",
-        "worked_example": "Illustrative example: an investor puts in $5m for 25%. If the company sells for $12m, a 1x non-participating investor compares $5m preference with $3m conversion proceeds and would normally choose $5m. Actual terms and seniority matter.",
+        "worked_example": "Illustrative example: $10m invested and $30m returned is 3.0x MOIC. If returned after 5 years, the annualised IRR is about 24.6%. These are teaching numbers, not deal data.",
         "takeaway": "Separate a company's operating quality from the price and terms at which you invest."
       },
       "vcic": {
@@ -134,9 +135,9 @@
       },
       "ai_note": "Basic rule-based teaching template. Add the optional Gemini API secret to generate a company-specific analysis."
     },
-    "region_focus": "Global",
+    "region_focus": "India",
     "reading_time_minutes": 15
   },
-  "concept_rotation_index": 1,
+  "concept_rotation_index": 2,
   "editor_note": "One story is selected for a focused 15-minute case study. Deal details not present in the supplied RSS excerpt are marked as unknown; possible investor rationale is a hypothesis, not a reported fact."
 }
