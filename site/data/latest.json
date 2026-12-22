@@ -1,35 +1,33 @@
 {
-  "date": "2026-12-21",
-  "generated_at": "2026-12-21T10:01:29.090585+08:00",
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T11:55:44.929830+08:00",
   "timezone": "Asia/Singapore",
   "title": "VC & PE Daily",
   "subtitle": "One deal. One investor lens. Fifteen minutes of learning.",
   "sources_checked": 15,
-  "candidate_count": 46,
+  "candidate_count": 76,
   "sources_with_errors": [
     "Entrackr: HTTPError: HTTP Error 404: Not Found",
-    "Tech.eu: HTTPError: HTTP Error 403: Forbidden",
     "Tech in Asia: HTTPError: HTTP Error 403: Forbidden",
     "KrASIA: HTTPError: HTTP Error 404: Not Found",
-    "a16z: HTTPError: HTTP Error 404: Not Found",
-    "India startup funding (Google News): HTTPError: HTTP Error 429: Too Many Requests"
+    "a16z: HTTPError: HTTP Error 404: Not Found"
   ],
   "case_study": {
     "story": {
-      "title": "DPIIT updates loan guarantee scheme for startups, keeps Rs 20 crore cap",
-      "url": "https://yourstory.com/2026/12/dpiit-updates-loan-guarantee-scheme-for-startups-keeps-rs-20-crore-cap",
-      "summary": "DPIIT has revised its startup credit guarantee scheme, retaining coverage of up to Rs 20 crore per borrower to make debt funding more accessible.",
-      "source": "YourStory",
-      "region": "India",
-      "published_at": "2026-12-20T12:00:37+00:00"
+      "title": "Dutch AI startup Desert Ant Labs raises €21 million to turn your cellphone into a data centre",
+      "url": "https://www.eu-startups.com/2026/12/dutch-ai-startup-desert-ant-labs-raises-e21-million-to-turn-your-cellphone-a-data-centre/",
+      "summary": "Desert Ant Labs, the Dutch AI lab building an intelligence layer for personal devices, has raised €21 million in Seed funding in order to fund new model research, support for more chips and a larger team. The investment was co-led by Plural and Relentless. Additional investors included Speedinvest, NP-Hard Ventures, TQ Ventures, and Point Nine. Paul […] The post Dutch AI startup Desert Ant Labs raises €21 million to turn your cellphone into a data centre appeared first on EU-Startups .",
+      "source": "EU-Startups",
+      "region": "Global",
+      "published_at": "2026-12-21T10:27:15+00:00"
     },
     "analysis": {
-      "company_at_a_glance": "The selected story concerns DPIIT updates loan guarantee scheme for startups, keeps Rs 20 crore cap. The RSS excerpt is a starting point, not a full company profile.",
-      "what_happened": "DPIIT has revised its startup credit guarantee scheme, retaining coverage of up to Rs 20 crore per borrower to make debt funding more accessible.",
+      "company_at_a_glance": "The selected story concerns Dutch AI startup Desert Ant Labs. The RSS excerpt is a starting point, not a full company profile.",
+      "what_happened": "Desert Ant Labs, the Dutch AI lab building an intelligence layer for personal devices, has raised €21 million in Seed funding in order to fund new model research, support for more chips and a larger team. The investment was co-led by Plural and Relentless. Additional investors included Speedinvest, NP-Hard Ventures, TQ Ventures, and Point Nine. Paul […] The post Dutch AI startup Desert Ant Labs raises €21 million to turn your cellphone into a data centre appeared first on EU-Startups .",
       "deal_facts": [
         {
           "label": "Company",
-          "value": "DPIIT updates loan guarantee scheme for startups, keeps Rs 20 crore cap"
+          "value": "Dutch AI startup Desert Ant Labs"
         },
         {
           "label": "Deal type",
@@ -117,11 +115,11 @@
         }
       ],
       "concept_lesson": {
-        "name": "IRR vs MOIC",
-        "definition": "MOIC measures how many times invested capital is returned. IRR measures the annualised rate of return and is sensitive to timing.",
-        "formula": "MOIC = Total cash returned / Total cash invested. For one cash outflow and one inflow, IRR = (Exit value / Investment)^(1 / years) - 1.",
+        "name": "VC/PE fund economics",
+        "definition": "Fund economics explain how investors (LPs) and the fund manager (GP) share costs, fees and profits. Key terms include management fee, carried interest, hurdle and distributions.",
+        "formula": "Simplified carry = Carry rate × Profits eligible for carry, after applying the fund's distribution waterfall and any hurdle or return of capital.",
         "connection_to_deal": "The excerpt does not disclose enough transaction detail to calculate this concept for the selected company. Use the clearly labelled illustration to learn the mechanics, then plug in verified deal terms if the article reports them.",
-        "worked_example": "Illustrative example: $10m invested and $30m returned is 3.0x MOIC. If returned after 5 years, the annualised IRR is about 24.6%. These are teaching numbers, not deal data.",
+        "worked_example": "Illustrative example: a fund returns $150m on $100m invested, producing $50m gross profit. At a simplified 20% carry with no hurdle or other adjustments, carry would be $10m. Real waterfalls can differ substantially.",
         "takeaway": "Separate a company's operating quality from the price and terms at which you invest."
       },
       "vcic": {
@@ -135,9 +133,9 @@
       },
       "ai_note": "Basic rule-based teaching template. Add the optional Gemini API secret to generate a company-specific analysis."
     },
-    "region_focus": "India",
+    "region_focus": "Global",
     "reading_time_minutes": 15
   },
-  "concept_rotation_index": 2,
+  "concept_rotation_index": 3,
   "editor_note": "One story is selected for a focused 15-minute case study. Deal details not present in the supplied RSS excerpt are marked as unknown; possible investor rationale is a hypothesis, not a reported fact."
 }
