@@ -1,33 +1,34 @@
 {
-  "date": "2026-12-22",
-  "generated_at": "2026-12-22T11:55:44.929830+08:00",
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T11:19:04.757771+08:00",
   "timezone": "Asia/Singapore",
   "title": "VC & PE Daily",
   "subtitle": "One deal. One investor lens. Fifteen minutes of learning.",
   "sources_checked": 15,
-  "candidate_count": 76,
+  "candidate_count": 103,
   "sources_with_errors": [
     "Entrackr: HTTPError: HTTP Error 404: Not Found",
+    "Tech.eu: HTTPError: HTTP Error 403: Forbidden",
     "Tech in Asia: HTTPError: HTTP Error 403: Forbidden",
     "KrASIA: HTTPError: HTTP Error 404: Not Found",
     "a16z: HTTPError: HTTP Error 404: Not Found"
   ],
   "case_study": {
     "story": {
-      "title": "Dutch AI startup Desert Ant Labs raises €21 million to turn your cellphone into a data centre",
-      "url": "https://www.eu-startups.com/2026/12/dutch-ai-startup-desert-ant-labs-raises-e21-million-to-turn-your-cellphone-a-data-centre/",
-      "summary": "Desert Ant Labs, the Dutch AI lab building an intelligence layer for personal devices, has raised €21 million in Seed funding in order to fund new model research, support for more chips and a larger team. The investment was co-led by Plural and Relentless. Additional investors included Speedinvest, NP-Hard Ventures, TQ Ventures, and Point Nine. Paul […] The post Dutch AI startup Desert Ant Labs raises €21 million to turn your cellphone into a data centre appeared first on EU-Startups .",
-      "source": "EU-Startups",
-      "region": "Global",
-      "published_at": "2026-12-21T10:27:15+00:00"
+      "title": "Metafin Nets ₹150 Cr From Lightrock To Expand Rural Solar Financing",
+      "url": "https://inc42.com/buzz/metafin-nets-%e2%82%b9150-cr-from-lightrock-to-expand-rural-solar-financing/",
+      "summary": "Cleantech-focused non-banking finance company (NBFC) Metafin has raised ₹150 Cr ($16.2 Mn) in its Series B funding round led by…",
+      "source": "Inc42",
+      "region": "India",
+      "published_at": "2026-12-22T11:27:01+00:00"
     },
     "analysis": {
-      "company_at_a_glance": "The selected story concerns Dutch AI startup Desert Ant Labs. The RSS excerpt is a starting point, not a full company profile.",
-      "what_happened": "Desert Ant Labs, the Dutch AI lab building an intelligence layer for personal devices, has raised €21 million in Seed funding in order to fund new model research, support for more chips and a larger team. The investment was co-led by Plural and Relentless. Additional investors included Speedinvest, NP-Hard Ventures, TQ Ventures, and Point Nine. Paul […] The post Dutch AI startup Desert Ant Labs raises €21 million to turn your cellphone into a data centre appeared first on EU-Startups .",
+      "company_at_a_glance": "The selected story concerns Metafin Nets ₹150 Cr From Lightrock To Expand Rural Solar Financing. The RSS excerpt is a starting point, not a full company profile.",
+      "what_happened": "Cleantech-focused non-banking finance company (NBFC) Metafin has raised ₹150 Cr ($16.2 Mn) in its Series B funding round led by…",
       "deal_facts": [
         {
           "label": "Company",
-          "value": "Dutch AI startup Desert Ant Labs"
+          "value": "Metafin Nets ₹150 Cr From Lightrock To Expand Rural Solar Financing"
         },
         {
           "label": "Deal type",
@@ -115,11 +116,11 @@
         }
       ],
       "concept_lesson": {
-        "name": "VC/PE fund economics",
-        "definition": "Fund economics explain how investors (LPs) and the fund manager (GP) share costs, fees and profits. Key terms include management fee, carried interest, hurdle and distributions.",
-        "formula": "Simplified carry = Carry rate × Profits eligible for carry, after applying the fund's distribution waterfall and any hurdle or return of capital.",
+        "name": "Portfolio construction",
+        "definition": "Portfolio construction is how a fund spreads capital across companies, stages, sectors and geographies while managing concentration, reserves and the possibility that many investments fail.",
+        "formula": "A useful lens is portfolio exposure = Capital invested in a company / Total fund commitments. Ownership targets and reserve needs affect the number of investments a fund can make.",
         "connection_to_deal": "The excerpt does not disclose enough transaction detail to calculate this concept for the selected company. Use the clearly labelled illustration to learn the mechanics, then plug in verified deal terms if the article reports them.",
-        "worked_example": "Illustrative example: a fund returns $150m on $100m invested, producing $50m gross profit. At a simplified 20% carry with no hurdle or other adjustments, carry would be $10m. Real waterfalls can differ substantially.",
+        "worked_example": "Illustrative example: a $100m fund investing $5m initially in a company has 5% of commitments deployed before follow-on reserves and fund expenses. This is not a recommended allocation.",
         "takeaway": "Separate a company's operating quality from the price and terms at which you invest."
       },
       "vcic": {
@@ -133,9 +134,9 @@
       },
       "ai_note": "Basic rule-based teaching template. Add the optional Gemini API secret to generate a company-specific analysis."
     },
-    "region_focus": "Global",
+    "region_focus": "India",
     "reading_time_minutes": 15
   },
-  "concept_rotation_index": 3,
+  "concept_rotation_index": 4,
   "editor_note": "One story is selected for a focused 15-minute case study. Deal details not present in the supplied RSS excerpt are marked as unknown; possible investor rationale is a hypothesis, not a reported fact."
 }
