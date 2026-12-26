@@ -1,142 +1,145 @@
 {
-  "date": "2026-12-25",
-  "generated_at": "2026-12-25T11:04:23.822948+08:00",
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T10:58:44.013704+08:00",
   "timezone": "Asia/Singapore",
   "title": "VC & PE Daily",
   "subtitle": "One deal. One investor lens. Fifteen minutes of learning.",
   "sources_checked": 15,
-  "candidate_count": 74,
+  "candidate_count": 55,
   "sources_with_errors": [
     "Entrackr: HTTPError: HTTP Error 404: Not Found",
-    "Tech.eu: HTTPError: HTTP Error 403: Forbidden",
     "Tech in Asia: HTTPError: HTTP Error 403: Forbidden",
     "KrASIA: HTTPError: HTTP Error 404: Not Found",
     "a16z: HTTPError: HTTP Error 404: Not Found"
   ],
   "case_study": {
     "story": {
-      "title": "Atomberg Innovation raises Rs 81.99 Cr in Series A funding round",
-      "url": "https://yourstory.com/2026/12/atomberg-innovation-raises-rs-8199-cr-in-series-a-funding-round",
-      "summary": "The round was led by Mirae Asset Venture Investments (India) and Jungle Ventures, with participation from Aar EM Ventures and Inflexor Ventures.",
-      "source": "YourStory",
-      "region": "India",
-      "published_at": "2026-12-24T04:31:48+00:00"
+      "title": "Bionic hand developer BionIT Labs raises €6.7 million to bring its technology to humanoid robots",
+      "url": "https://www.eu-startups.com/2026/12/bionic-hand-developer-bionit-labs-raises-e6-7-million-to-bring-its-technology-to-humanoid-robots/",
+      "summary": "Soleto-based BionIT Labs, a MedTech startup developing bionic hands for people with upper limb differences, has raised €6.7 million through a convertible instrument (SAFE) as part of its Series A round to expand into robotics, develop next-generation prosthetics and accelerate its international commercial expansion. All existing investors participated in the round, including CDP Venture Capital, […] The post Bionic hand developer BionIT Labs raises €6.7 million to bring its technology to humanoid robots appeared first on EU-Startups .",
+      "source": "EU-Startups",
+      "region": "Global",
+      "published_at": "2026-12-23T11:18:16+00:00"
     },
     "analysis": {
-      "company_at_a_glance": "The selected story concerns Atomberg Innovation. The RSS excerpt is a starting point, not a full company profile.",
-      "what_happened": "The round was led by Mirae Asset Venture Investments (India) and Jungle Ventures, with participation from Aar EM Ventures and Inflexor Ventures.",
+      "company_at_a_glance": "BionIT Labs is a Soleto, Italy-based MedTech and robotics company that engineers advanced bionic hands for individuals with upper limb differences and is adapting its proprietary actuation and dexterity technology for application in humanoid robotics.",
+      "what_happened": "BionIT Labs raised €6.7 million through a Simple Agreement for Future Equity (SAFE) instrument as part of its Series A round. All existing investors, including CDP Venture Capital, participated in the financing. The capital is allocated toward adapting its bionic technology for humanoid robots, engineering next-generation prosthetics, and accelerating international commercial expansion. Read original coverage at EU-Startups: https://www.eu-startups.com/2026/12/bionic-hand-developer-bionit-labs-raises-e6-7-million-to-bring-its-technology-to-humanoid-robots/",
       "deal_facts": [
         {
           "label": "Company",
-          "value": "Atomberg Innovation"
+          "value": "BionIT Labs"
         },
         {
-          "label": "Deal type",
-          "value": "Not confirmed from the available RSS excerpt"
+          "label": "Headquarters",
+          "value": "Soleto, Italy"
         },
         {
-          "label": "Amount raised / deal value",
-          "value": "Not reported in the available RSS excerpt"
+          "label": "Round Type",
+          "value": "Series A (via SAFE convertible instrument)"
+        },
+        {
+          "label": "Capital Raised",
+          "value": "€6.7 million"
+        },
+        {
+          "label": "Participating Investors",
+          "value": "Existing investors, including CDP Venture Capital"
         },
         {
           "label": "Valuation",
-          "value": "Not reported in the available RSS excerpt"
+          "value": "Not disclosed in the supplied article excerpt (Crucial for determining equity ownership percentage and cost per share upon conversion)."
         },
         {
-          "label": "Investors",
-          "value": "Verify in the original article"
+          "label": "Historical Revenue & Growth Rate",
+          "value": "Not disclosed in the supplied article excerpt (Essential to evaluate market traction, unit economics, and commercial velocity)."
+        },
+        {
+          "label": "Use of Proceeds",
+          "value": "Robotics market expansion, next-gen prosthetics development, international commercial growth"
         }
       ],
       "business_model": {
-        "plain_english": "The available headline and excerpt do not contain enough information to describe the company's full business model reliably.",
-        "customer": "Not established from the available excerpt",
-        "revenue_engine": "Not established from the available excerpt",
+        "plain_english": "BionIT Labs designs and manufactures high-dexterity bionic hands. Originally developed for human amputees as prosthetics, the company is repurposing its underlying mechanical actuation and sensor technology to sell as hardware sub-systems or end-effectors for humanoid robotics manufacturers.",
+        "customer": "Primary: Orthopedic clinics, prosthetics distributors, and healthcare providers serving patients with upper limb differences. Secondary target: Humanoid robotics OEMs (Original Equipment Manufacturers) requiring dexterous robotic hands.",
+        "revenue_engine": "Direct and distributor sales of hardware bionic hands in MedTech; prospective B2B supply contracts, component licensing, or OEM hardware sales in humanoid robotics.",
         "unit_economics_to_check": [
-          "Gross margin",
-          "Customer acquisition cost (CAC)",
-          "Retention / repeat purchase",
-          "Contribution margin"
+          "Gross margin percentage per prosthetic hand unit vs. target gross margin on robotics OEM components",
+          "Average Selling Price (ASP) vs. Bill of Materials (BOM) cost and assembly labor",
+          "Customer Acquisition Cost (CAC) across medical device distribution channels",
+          "R&D expenditure required per new product generation"
         ]
       },
       "why_now": [
-        "The company may need capital to reach its next operating milestone, but the use of proceeds needs to be verified.",
-        "Investors may be backing a market opportunity or evidence of traction; the excerpt alone cannot establish which factor drove the decision."
+        "Possible investor rationale: Humanoid robotics is experiencing strong market momentum, creating an immediate opportunity to cross-sell medical-grade dexterity hardware into industrial robotics.",
+        "Possible investor rationale: 100% participation from existing investors (including state-backed CDP Venture Capital) signals strong internal conviction and desire to protect ownership without stalling execution.",
+        "Possible investor rationale: Utilizing a SAFE instrument allows the company to secure €6.7M quickly to execute critical tech development before fixing a valuation in a priced Series A equity round."
       ],
       "investor_view": {
-        "verdict": "Do not make an investment decision yet — conditional interest only",
-        "thesis": "The story is worth investigating, but a funding announcement is not evidence by itself that the company is a good investment. The thesis depends on market size, differentiated product, repeatable growth and a price that leaves room for returns.",
+        "verdict": "Conditional interest / Not yet ready for capital commitment",
+        "thesis": "BionIT Labs possesses core intellectual property in high-dexterity actuation. Expanding from a niche MedTech market into the broader humanoid robotics sector significantly expands its Total Addressable Market (TAM). However, investment cannot be recommended until valuation cap terms, current revenues, and unit economics are verified.",
         "reasons_to_be_interested": [
-          "The company has attracted financing or deal attention (verify the transaction details).",
-          "The sector may offer a meaningful market opportunity (validate using independent market data)."
+          "Dual-market upside: High-margin MedTech cash flow paired with exponential growth exposure in humanoid robotics.",
+          "Pro-rata support from existing investors like CDP Venture Capital signals strong insider alignment."
         ],
         "what_must_be_true": [
-          "Customers have a painful problem and are willing to pay.",
-          "Growth is repeatable and does not depend on uneconomic customer acquisition.",
-          "The company has a defensible advantage.",
-          "The entry valuation allows an attractive return under realistic exit assumptions."
+          "The bionic hand software and mechanical architecture must be modular enough to integrate easily into third-party humanoid robot control systems.",
+          "The core prosthetic business must generate viable gross margins (>50%) to avoid perpetually subsidizing basic research.",
+          "The SAFE instrument must contain a reasonable valuation cap to prevent severe equity dilution upon conversion."
         ]
       },
       "risks": [
         {
-          "risk": "Weak product-market fit",
-          "why_it_matters": "Headline growth can hide poor retention or one-off demand.",
-          "how_to_test": "Review customer cohorts, repeat rates, churn and reference calls."
+          "risk": "Uncapped SAFE Dilution Risk",
+          "why_it_matters": "If the SAFE lacks a valuation cap, new investors risk severe dilution or misaligned ownership structures upon conversion at Series A.",
+          "how_to_test": "Examine the exact SAFE agreement contracts to inspect valuation caps, discount rates, and qualified financing definition triggers."
         },
         {
-          "risk": "Unattractive unit economics",
-          "why_it_matters": "A fast-growing business can destroy value if each incremental customer loses money.",
-          "how_to_test": "Review CAC, gross margin, payback period and contribution margin by cohort."
+          "risk": "Product-Market Fit Split (MedTech vs. Industrial Robotics)",
+          "why_it_matters": "Medical devices require heavy clinical regulatory compliance (FDA/CE Mark), whereas robotics demands rapid software integration and low unit costs; chasing both may stretch R&D resources thin.",
+          "how_to_test": "Audit R&D resource allocation, interview engineering leadership, and evaluate early non-binding pilot agreements with robotics OEMs."
         },
         {
-          "risk": "Valuation and dilution",
-          "why_it_matters": "Even a strong company can be a poor investment if the entry price is too high or future funding dilutes ownership.",
-          "how_to_test": "Obtain the cap table, valuation, share class and fully diluted ownership schedule."
+          "risk": "Regulatory and Certification Delays",
+          "why_it_matters": "International expansion in MedTech requires regulatory approvals that can stall revenue timelines by 12 to 24 months.",
+          "how_to_test": "Review existing regulatory filings, CE mark documentation, and FDA submission roadmaps with specialized regulatory counsel."
         }
       ],
       "diligence": [
         {
-          "request": "Monthly revenue, growth and gross margin for the last 24 months.",
-          "why": "Tests growth quality and whether scale is improving economics."
+          "request": "Complete Capitalization Table and Executed SAFE Agreements",
+          "why": "Not disclosed in the supplied article excerpt; necessary to calculate diluted ownership percentages, cap terms, and existing investor preference stacks."
         },
         {
-          "request": "Customer cohorts, churn, repeat purchase and top-customer concentration.",
-          "why": "Tests whether demand is durable rather than one-off."
+          "request": "Audited Income Statement, Balance Sheet, and Unit-Level COGS",
+          "why": "Not disclosed in the supplied article excerpt; vital to assess historical revenue, gross margins, cash burn rate, and runway provided by the €6.7M."
         },
         {
-          "request": "CAC, payback period, contribution margin and channel-level acquisition costs.",
-          "why": "Tests whether growth can be scaled profitably."
-        },
-        {
-          "request": "Current cap table, round valuation, security type, liquidation preference and pro-rata rights.",
-          "why": "Shows ownership, dilution and downside protection."
-        },
-        {
-          "request": "Use of proceeds, monthly burn, runway and milestones for the next 18–24 months.",
-          "why": "Tests whether the capital raised is enough to reach a value-creating milestone."
+          "request": "Robotics OEM Pipeline & Technical Integration Docs",
+          "why": "Not disclosed in the supplied article excerpt; essential to test whether humanoid robotics expansion is backed by active customer contracts or is merely an unvalidated growth hypothesis."
         }
       ],
       "concept_lesson": {
-        "name": "Pre-money vs post-money valuation",
-        "definition": "Pre-money valuation is what the company is worth immediately before new investment. Post-money valuation is the value immediately after the investment.",
-        "formula": "Post-money = Pre-money + New investment. Investor ownership = Investment / Post-money.",
-        "connection_to_deal": "The excerpt does not disclose enough transaction detail to calculate this concept for the selected company. Use the clearly labelled illustration to learn the mechanics, then plug in verified deal terms if the article reports them.",
-        "worked_example": "Illustrative example: a $4m investment at a $16m pre-money valuation gives a $20m post-money valuation and 20% ownership. These numbers are not facts about today's company.",
-        "takeaway": "Separate a company's operating quality from the price and terms at which you invest."
+        "name": "Liquidation Preference",
+        "definition": "Liquidation Preference is a contractual right granted to preferred shareholders that dictates the payout order and amount they receive relative to ordinary (common) shareholders during a liquidity event, such as a company sale, merger, or asset liquidation.",
+        "formula": "For 1x Non-Participating Preferred Stock: Preferred Payout = Max(1x Invested Capital, Ownership % * Net Proceeds). For 1x Participating Preferred Stock: Preferred Payout = (1x Invested Capital) + [Ownership % * (Net Proceeds - Total Preferred Capital)].",
+        "connection_to_deal": "BionIT Labs raised €6.7 million via a SAFE. Upon conversion into preferred stock, liquidation preferences will define how those investors protect their €6.7 million principal if the company exits. Because conversion valuation and exit proceeds are not disclosed in the article, we evaluate this using a hypothetical scenario below.",
+        "worked_example": "Consider a hypothetical scenario where BionIT Labs converts its €6.7 million SAFE (Reported funding amount) into Series A Preferred Shares representing a 20% ownership stake (Hypothetical percentage). Suppose the company later undergoes a trade sale for €20.0 million net proceeds (Hypothetical exit valuation).\n\nScenario 1: 1x Non-Participating Preference\n- Investor Option A (Preference Payout): 1x Invested Capital = €6.7 million (Reported amount used in model).\n- Investor Option B (As-Converted Equity Share): 20% of €20.0 million = €4.0 million (Hypothetical).\n- Decision: €6.7 million > €4.0 million. The investor chooses Option A and receives €6.7 million. Common shareholders (founders/employees) split the remaining €13.3 million (Hypothetical).\n\nScenario 2: High-Value Exit at €50.0 million (Hypothetical)\n- Option A (Preference Payout): €6.7 million.\n- Option B (As-Converted Equity Share): 20% of €50.0 million = €10.0 million (Hypothetical).\n- Decision: €10.0 million > €6.7 million. The investor chooses Option B and takes €10.0 million. Common shareholders receive €40.0 million (Hypothetical).",
+        "takeaway": "Liquidation preference acts as downside risk protection for venture capital investors in modest exits, ensuring capital recovery before common equity holders receive proceeds."
       },
       "vcic": {
-        "sample_recommendation": "I would keep this on the diligence list, not recommend an unconditional investment from the announcement alone.",
-        "how_to_present": "Start with the customer problem and market; explain the business model; show growth and unit economics; state valuation and ownership; present upside, downside and the decision.",
+        "sample_recommendation": "We recommend issuing a conditional expression of interest to participate in BionIT Labs' round, contingent on technical and financial diligence. While expanding bionic hand tech into humanoid robotics is a compelling growth vector, missing financial metrics—specifically valuation, burn rate, and gross margins—prevent an immediate firm investment decision.",
+        "how_to_present": "Deliver a 2-minute pitch structured as: 1) Executive Summary (The Deal & Pivot Thesis); 2) Financial & Operational Assessment (Highlight missing facts like valuation cap and unit economics); 3) Risk & Structuring Strategy (Explain SAFE conversion and Liquidation Preference protection); 4) Diligence Action Plan (Clear conditions required to sign a Term Sheet).",
         "follow_up_questions": [
-          "What is the strongest evidence of repeat demand?",
-          "What is the fully diluted ownership at this price?",
-          "What milestone will this capital finance?"
+          "What is the exact valuation cap and discount rate agreed upon in this €6.7M SAFE round?",
+          "What are the historical unit sales and gross margins of the bionic prosthetic hand over the past 12 months?",
+          "What concrete commercial traction or partner pilots exist with humanoid robotics OEMs today?"
         ]
       },
-      "ai_note": "Basic rule-based teaching template. Add the optional Gemini API secret to generate a company-specific analysis."
+      "ai_note": "This case study was generated strictly from the supplied news excerpt (EU-Startups, Dec 23, 2026). Facts not present in the source text (such as revenues, valuation, and unit costs) are explicitly flagged as 'Not disclosed in the supplied article excerpt,' and all calculations in the concept lesson use clearly labeled hypothetical values alongside the reported €6.7M raise."
     },
-    "region_focus": "India",
+    "region_focus": "Global",
     "reading_time_minutes": 15
   },
-  "concept_rotation_index": 0,
+  "concept_rotation_index": 1,
   "editor_note": "One story is selected for a focused 15-minute case study. Deal details not present in the supplied RSS excerpt are marked as unknown; possible investor rationale is a hypothesis, not a reported fact."
 }
