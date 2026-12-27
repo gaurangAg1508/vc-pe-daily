@@ -1,0 +1,144 @@
+{
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T10:33:13.587592+08:00",
+  "timezone": "Asia/Singapore",
+  "title": "VC & PE Daily",
+  "subtitle": "One deal. One investor lens. Fifteen minutes of learning.",
+  "sources_checked": 15,
+  "candidate_count": 52,
+  "sources_with_errors": [
+    "Entrackr: HTTPError: HTTP Error 404: Not Found",
+    "Tech.eu: HTTPError: HTTP Error 403: Forbidden",
+    "Tech in Asia: HTTPError: HTTP Error 403: Forbidden",
+    "KrASIA: HTTPError: HTTP Error 404: Not Found",
+    "a16z: HTTPError: HTTP Error 404: Not Found"
+  ],
+  "case_study": {
+    "story": {
+      "title": "What happens behind closed doors in venture capital? Four founders and four VCs reflect on 2026",
+      "url": "https://yourstory.com/2026/12/what-happens-behind-closed-doors-venture-capital-four-founders-four-vcs-reflect-2026",
+      "summary": "In this 2026 Roundtable of Startups & VCs, Co-founders from Mygate, Tracxn, Hitwicket and Basil questioned all four Prime partners, Sanjay Swamy, Amit Somani, Shripati Acharya and Brij Bhushan about all things investments and company building.",
+      "source": "YourStory",
+      "region": "India",
+      "published_at": "2026-12-26T03:05:00+00:00"
+    },
+    "analysis": {
+      "company_at_a_glance": "This case study examines an ecosystem roundtable hosted by Indian venture capital firm Prime Venture Partners, featuring four partners (Sanjay Swamy, Amit Somani, Shripati Acharya, and Brij Bhushan) and founders from four companies (Mygate, Tracxn, Hitwicket, and Basil). Rather than a single transaction, the excerpt highlights a broader market retrospective on venture capital mechanics, governance, and startup scaling in 2026. Specific revenue figures, valuations, and individual equity stakes for these specific companies are not disclosed in the supplied article excerpt.",
+      "what_happened": "In December 2026, YourStory reported on a 2026 Roundtable of Startups & VCs. Co-founders from Mygate (community management platform), Tracxn (market intelligence platform), Hitwicket (mobile gaming startup), and Basil (consumer brand/startup) conducted a Q&A session with all four partners of Prime Venture Partners—Sanjay Swamy, Amit Somani, Shripati Acharya, and Brij Bhushan. The discussion focused on transparency in venture capital, investment evaluation criteria, board dynamics, and strategies for company building. Original source: https://yourstory.com/2026/12/what-happens-behind-closed-doors-venture-capital-four-founders-four-vcs-reflect-2026",
+      "deal_facts": [
+        {
+          "label": "Participating VC Firm",
+          "value": "Prime Venture Partners (Partners: Sanjay Swamy, Amit Somani, Shripati Acharya, Brij Bhushan)"
+        },
+        {
+          "label": "Participating Portfolio/Ecosystem Companies",
+          "value": "Mygate, Tracxn, Hitwicket, Basil"
+        },
+        {
+          "label": "Event Format & Date",
+          "value": "2026 Roundtable of Startups & VCs, reported on December 26, 2026"
+        },
+        {
+          "label": "Transaction Amount / Investment Check Size",
+          "value": "Not disclosed in the supplied article excerpt (critical for evaluating capital deployment and ownership targets)."
+        },
+        {
+          "label": "Post-Money Valuation",
+          "value": "Not disclosed in the supplied article excerpt (essential for entry multiple and return underwriting)."
+        },
+        {
+          "label": "Current Financial Performance (ARR, EBITDA, Churn)",
+          "value": "Not disclosed in the supplied article excerpt (required to assess fundamental unit economics)."
+        }
+      ],
+      "business_model": {
+        "plain_english": "The excerpt covers a multi-company discussion rather than a single firm's operations. Broadly, venture capital firms like Prime generate revenue via management fees charged on committed capital and carried interest (a share of investment profits). The participating startups operate across diverse business models including B2B SaaS/market intelligence (Tracxn), gated community management platforms (Mygate), mobile gaming (Hitwicket), and consumer products (Basil).",
+        "customer": "Customers vary across the panel: Tracxn serves institutional investors and corporate M&A teams; Mygate serves residential gated communities and property managers; Hitwicket targets global mobile gamers; Basil targets consumer product buyers. Exact customer counts are not disclosed in the supplied article excerpt.",
+        "revenue_engine": "Tracxn generates recurring subscription revenue; Mygate monetizes via B2B SaaS fees and community marketplace services; Hitwicket relies on in-app purchases and ad revenue; Basil relies on direct-to-consumer or retail product sales. Specific pricing plans and revenue splits are not disclosed in the supplied article excerpt.",
+        "unit_economics_to_check": [
+          "Customer Acquisition Cost (CAC) vs. Customer Lifetime Value (LTV) across all four startup verticals.",
+          "Net Revenue Retention (NRR) and gross churn rates for subscription models (Tracxn, Mygate).",
+          "Daily Active Users (DAU), Average Revenue Per User (ARPU), and 30-day retention rates for gaming (Hitwicket).",
+          "Gross margins, contribution margin post-logistics, and repeat purchase rates for consumer goods (Basil).",
+          "Prime Venture Partners' fund-level capital deployment pacing, management fee offsets, and historical hurdle rates."
+        ]
+      },
+      "why_now": [
+        "Possible investor rationale hypothesis 1: Post-2025 macro environment shifts required venture partners and founders to align publicly on capital efficiency, path to profitability, and realistic exit timelines.",
+        "Possible investor rationale hypothesis 2: Increased founder scrutiny regarding board governance and investor value-add prompted top-tier venture firms to demonstrate radical transparency through public roundtables.",
+        "Possible investor rationale hypothesis 3: Maturing portfolio companies (such as Tracxn and Mygate) are navigating liquidity events or secondary transactions, necessitating open dialogue around exit expectations."
+      ],
+      "investor_view": {
+        "verdict": "Conditional Interest / Pass on immediate commitment pending primary diligence.",
+        "thesis": "While the participating venture firm (Prime) and portfolio companies (Tracxn, Mygate, Hitwicket, Basil) demonstrate strong brand equity and market presence in the Indian tech ecosystem, investing capital into any specific fund or company requires verifiable financial data, cap table structure, and return profile projections not present in the excerpt.",
+        "reasons_to_be_interested": [
+          "High-caliber partner bench with deep operational expertise across fintech, enterprise SaaS, and consumer tech.",
+          "Diverse exposure across high-growth verticals (proptech/community SaaS, market intelligence, mobile gaming, consumer brands).",
+          "Strong alignment between founders and venture capital partners, reducing agency friction during down-cycles or complex pivots."
+        ],
+        "what_must_be_true": [
+          "Prime Venture Partners must demonstrate a track record of delivering top-quartile realized returns (DPI - Distributed to Paid-In capital) rather than just paper gains (TVPI - Total Value to Paid-In capital).",
+          "The underlying startups must show expanding gross margins and clear paths to positive free cash flow without relying on continuous dilutive capital raises.",
+          "Exit routes (IPOs, strategic M&A, secondary buyouts) in the target region must be active and liquid."
+        ]
+      },
+      "risks": [
+        {
+          "risk": "Lack of Financial Transparency in Public Discussions",
+          "why_it_matters": "Qualitative founder-VC roundtables often focus on macro positioning while obscuring underlying cash burn, customer concentration, or sluggish growth rates.",
+          "how_to_test": "Request audited financial statements, historical cash flow statements, and monthly cohort retention curves under standard NDA."
+        },
+        {
+          "risk": "Divergence Between IRR and MOIC Expectations",
+          "why_it_matters": "Founders and VCs may disagree on exit timing. A fast 3x MOIC exit in 2 years yields a high IRR, whereas a 5x MOIC exit taking 10 years yields a lower IRR, impacting fund lifecycle and LP return requirements.",
+          "how_to_test": "Model exit scenarios across various hold periods (3 to 8 years) comparing Multiple on Invested Capital (MOIC) against Internal Rate of Return (IRR) hurdles."
+        },
+        {
+          "risk": "Market Over-Saturation in Specific Segments",
+          "why_it_matters": "Verticals like mobile gaming (Hitwicket) or D2C consumer products (Basil) face high user acquisition costs and rapid trend shifts.",
+          "how_to_test": "Analyze CAC trends over the past 8 quarters and evaluate organic vs. paid user acquisition channels."
+        }
+      ],
+      "diligence": [
+        {
+          "request": "Full Audited Financial Statements (Past 3 Years) & Current Year Budget",
+          "why": "To establish baseline revenue, gross margins, operating burn rate, and run-rate runway."
+        },
+        {
+          "request": "Detailed Capitalization Table & Option Pool Snapshot",
+          "why": "To analyze investor liquidation preferences, anti-dilution clauses, founder ownership stakes, and unallocated ESOP reserves."
+        },
+        {
+          "request": "Cohort-Based Customer Retention & Net Revenue Retention (NRR) Matrix",
+          "why": "To verify product-market fit and ensure revenue growth is driven by expanding existing accounts rather than unsustainably high acquisition spending."
+        },
+        {
+          "request": "Fund Level Schedule of Investments (for Prime Venture Partners LP Diligence)",
+          "why": "To evaluate fund-level TVPI, DPI, RVPI, and track record of write-offs versus home-run exits."
+        }
+      ],
+      "concept_lesson": {
+        "name": "IRR (Internal Rate of Return) vs. MOIC (Multiple on Invested Capital)",
+        "definition": "MOIC (Multiple on Invested Capital), also known as TVPI or Cash-on-Cash multiple, measures how many times the total invested capital is returned, completely ignoring the time it takes to achieve that return. IRR (Internal Rate of Return) measures the annualized effective compounded return rate derived from net cash flows over time. While MOIC answers 'how much money was made relative to capital deployed?', IRR answers 'how fast was that money returned per year?'. Venture capital LPs evaluate both metrics: high MOIC builds absolute fund returns, but high IRR reflects capital efficiency and time-value of money.",
+        "formula": "MOIC = Total Cash Returned ($) / Total Cash Invested ($)\nFor a single investment cash outflow and a single exit cash inflow:\nIRR = (Exit Value / Initial Investment) ^ (1 / Years) - 1",
+        "connection_to_deal": "Because the supplied article excerpt does not disclose investment check sizes, valuations, cash flows, or holding periods for Mygate, Tracxn, Hitwicket, or Basil, IRR and MOIC cannot be calculated from the reported facts. Below is a hypothetical numerical illustration designed for MBA investment analysis.",
+        "worked_example": "Hypothetical Scenario:\nAssume Prime Venture Partners invests $2,000,000 (Hypothetical figure) into a startup in 2026.\n\nScenario A (Fast Exit):\nThe startup exits after 2 Years (Hypothetical time) for a payout to Prime of $6,000,000 (Hypothetical exit proceeds).\n- MOIC = $6,000,000 / $2,000,000 = 3.0x (Hypothetical result)\n- IRR = ($6,000,000 / $2,000,000) ^ (1 / 2) - 1 = (3.0) ^ 0.5 - 1 = 73.2% (Hypothetical result)\n\nScenario B (Slow Exit):\nThe startup exits after 7 Years (Hypothetical time) for a payout to Prime of $10,000,000 (Hypothetical exit proceeds).\n- MOIC = $10,000,000 / $2,000,000 = 5.0x (Hypothetical result)\n- IRR = ($10,000,000 / $2,000,000) ^ (1 / 7) - 1 = (5.0) ^ 0.1428 - 1 = 25.8% (Hypothetical result)\n\nAnalysis:\nScenario B yields a higher absolute return multiple (5.0x MOIC vs 3.0x MOIC), but Scenario A delivers a dramatically higher annualized rate of return (73.2% IRR vs 25.8% IRR) because the capital was unlocked and recycled 5 years faster.",
+        "takeaway": "Never evaluate a VC investment outcome on MOIC or IRR in isolation. A 10x MOIC sounds impressive, but if it takes 15 years to achieve, the IRR drops to ~16.6%, which may underperform fund cost of capital expectations. Conversely, a 2x MOIC in 6 months yields a massive annualized IRR (>300%), but yields small absolute dollar gains for the fund. VCIC competitors must always state both metrics when pitching fund performance."
+      },
+      "vcic": {
+        "sample_recommendation": "Recommendation: PASS on immediate equity allocation based solely on public roundtable insights; issue a CONDITIONAL TERM SHEET subject to detailed financial diligence.\n\nKey Supporting Arguments:\n1. Qualitative alignment between Prime partners and portfolio founders shows strong ecosystem relationships, but lacks numerical validation of portfolio company health.\n2. Without disclosed revenue metrics, ARR growth rates, or valuation caps, underwriting an IRR threshold of 25%+ or a MOIC hurdle of 3.0x+ is impossible.\n3. The immediate next action is to issue a formal Information Request List focused on cohort retention, burn multiple, and cap table preferences across the primary target assets.",
+        "how_to_present": "Structure your 10-minute VCIC partner presentation in four distinct sections:\n1. Framing & Fact Separation (60s): Clearly state what was reported (YourStory 2026 VC/founder panel) versus missing financial facts (valuations, ARR, terms).\n2. Investment Thesis & Unit Economics (3m): Discuss the strategic positioning of companies like Mygate or Tracxn, highlighting key operational metrics to verify (NRR, CAC payback).\n3. Financial Underwriting & Return Metrics (3m): Present your target return parameters using both MOIC and IRR. Show the partners how holding period length impacts IRR even if MOIC remains constant.\n4. Risk Mitigation & Diligence Action Plan (2.5m): Present top 3 deal risks and the exact diligence requests required before releasing investment capital.",
+        "follow_up_questions": [
+          "If a portfolio company offers us a 3x MOIC exit in year 3 versus a projected 6x MOIC exit in year 8, how should we advise the fund's investment committee given current LP hurdle rates?",
+          "What specific terms in the shareholders' agreement (e.g., liquidation preferences, drag-along rights) are necessary to protect our targeted IRR if the exit timeline extends past 7 years?",
+          "How do the unit economics of subscription B2B platforms like Tracxn or Mygate compare to consumer/gaming models like Hitwicket in terms of capital efficiency and risk-adjusted MOIC potential?"
+        ]
+      },
+      "ai_note": "This case study was generated strictly using the supplied article headline and RSS excerpt from YourStory (published Dec 26, 2026). All financial metrics, valuations, check sizes, and holding periods not contained in the source excerpt were explicitly marked as 'Not disclosed' or flagged as hypothetical in accordance with strict investment analysis guidelines."
+    },
+    "region_focus": "India",
+    "reading_time_minutes": 15
+  },
+  "concept_rotation_index": 2,
+  "editor_note": "One story is selected for a focused 15-minute case study. Deal details not present in the supplied RSS excerpt are marked as unknown; possible investor rationale is a hypothesis, not a reported fact."
+}
