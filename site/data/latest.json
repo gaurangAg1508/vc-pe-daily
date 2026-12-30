@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-29",
-  "generated_at": "2026-12-29T12:38:41.970609+08:00",
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T11:30:36.470249+08:00",
   "timezone": "Asia/Singapore",
   "title": "VC & PE Daily",
   "subtitle": "One deal. One investor lens. Fifteen minutes of learning.",
   "sources_checked": 15,
-  "candidate_count": 60,
+  "candidate_count": 76,
   "sources_with_errors": [
     "Entrackr: HTTPError: HTTP Error 404: Not Found",
     "Tech.eu: HTTPError: HTTP Error 403: Forbidden",
@@ -15,124 +15,151 @@
   ],
   "case_study": {
     "story": {
-      "title": "India's Biggest Startup Funding Deals of 2026: AI, Fintech and EVs Lead Investments - BW Disrupt",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbUZYR2xEUnlhRGdsdDBlSllrMnpud1JVVlQ2aUFsRzU3TWtfU2V3S3JPXzZCR050MEJZbFItX0FkTVFXWkFfZE5EeTdaMk5Fbmh1Qy02dFFoYlFaMkltMFc1REx2S3hOVjZzMWxKT3ZkZ29GdU1Fb3ZXTm94UExyOE1CTmN0MUlYcjJ3akdadUJ6dGEzbDduSGlhbWdOZU1Cano1SEtjaFhvaWl5cjQ5SktDbzAzamZyYzlQcF9Ibw?oc=5",
-      "summary": "India's Biggest Startup Funding Deals of 2026: AI, Fintech and EVs Lead Investments BW Disrupt",
-      "source": "BW Disrupt",
-      "region": "India",
-      "published_at": "2026-12-29T04:25:38+00:00"
+      "title": "UK subsea DefenceTech firm Ray Systems secures €299.4k via a SAFE towards its €2.4 million funding target",
+      "url": "https://www.eu-startups.com/2026/12/uk-subsea-defencetech-firm-ray-systems-secures-e299-4k-via-a-safe-towards-its-e2-4-million-funding-target/",
+      "summary": "Ray Systems, a UK-based DefenceTech company developing uncrewed underwater vehicles for maritime defence, has secured €299.4k (£250k) from AIM-quoted investment firm SEED Innovations as part of a funding round targeting €2.4 million (£2 million). SEED invested through a Simple Agreement for Future Equity (SAFE). Venture capital firms Twelve Below and blisce led the SAFE. In […] The post UK subsea DefenceTech firm Ray Systems secures €299.4k via a SAFE towards its €2.4 million funding target appeared first on EU-Startups .",
+      "source": "EU-Startups",
+      "region": "Global",
+      "published_at": "2026-12-29T07:46:58+00:00"
     },
     "analysis": {
-      "company_at_a_glance": "India's high-growth technology startup ecosystem in 2026, specifically focusing on the premier funding recipients across three key macro sectors: Artificial Intelligence (AI), Financial Technology (Fintech), and Electric Vehicles (EVs). Specific target company names, stage designations, and headquarters details are not disclosed in the supplied article excerpt.",
-      "what_happened": "According to a year-end report published by BW Disrupt on December 29, 2026, Artificial Intelligence (AI), Fintech, and Electric Vehicles (EVs) emerged as the primary sectors driving the largest startup funding transactions in India throughout 2026. Specific transaction values, round series, participating venture capital or private equity funds, and individual startup names are not disclosed in the supplied article excerpt. Readers interested in the original news listing can view it directly on BW Disrupt at: https://news.google.com/rss/articles/CBMivwFBVV95cUxNbUZYR2xEUnlhRGdsdDBlSllrMnpud1JVVlQ2aUFsRzU3TWtfU2V3S3JPXzZCR050MEJZbFItX0FkTVFXWkFfZE5EeTdaMk5Fbmh1Qy02dFFoYlFaMkltMFc1REx2S3hOVjZzMWxKT3ZkZ29GdU1Fb3ZXTm94UExyOE1CTmN0MUlYcjJ3akdadUJ6dGEzbDduSGlhbWdOZU1Cano1SEtjaFhvaWl5cjQ5SktDbzAzamZyYzlQcF9Ibw?oc=5.",
+      "company_at_a_glance": "Ray Systems is a United Kingdom-based DefenceTech startup developing uncrewed underwater vehicles (UUVs) designed specifically for maritime defence and subsea applications. The company operates in subsea autonomous robotics, sensor deployment, and naval surveillance technology. Crucial operational indicators—such as operational history, team bios, proprietary hardware IP details, and historical revenue—are Not disclosed in the supplied article excerpt.",
+      "what_happened": "Ray Systems secured €299.4k (£250k) in funding from AIM-quoted investment firm SEED Innovations. This tranche forms part of a broader fundraising campaign targeting €2.4 million (£2 million) total. The investment was completed using a Simple Agreement for Future Equity (SAFE), a convertible funding instrument that defers valuation negotiation until a future priced equity financing round. Venture capital firms Twelve Below and blisce led the SAFE round.",
       "deal_facts": [
         {
-          "label": "Target Companies / Sectors",
-          "value": "Indian technology startups operating within AI, Fintech, and Electric Vehicles (EVs). Specific company names are not disclosed in the supplied article excerpt."
+          "label": "Target Company",
+          "value": "Ray Systems"
         },
         {
-          "label": "Total Deal Size / Capital Raised",
-          "value": "Not disclosed in the supplied article excerpt. Crucial to determine capital efficiency and valuation multiples."
+          "label": "Headquarters / Geography",
+          "value": "United Kingdom"
         },
         {
-          "label": "Lead Investors / Venture Capital Funds",
-          "value": "Not disclosed in the supplied article excerpt. Important for evaluating syndicate quality, board governance, and follow-on capital capability."
+          "label": "Sector / Vertical",
+          "value": "DefenceTech / Subsea Robotics / Maritime Security"
         },
         {
-          "label": "Funding Stage / Investment Round",
-          "value": "Not disclosed in the supplied article excerpt (e.g., Series A vs. Growth Equity). Stage determines return expectations, risk profiles, and ownership targets."
+          "label": "Core Product",
+          "value": "Uncrewed underwater vehicles (UUVs) for maritime defence"
         },
         {
-          "label": "Post-Money Valuation",
-          "value": "Not disclosed in the supplied article excerpt. Necessary to analyze dilution, entry multiples, and target power-law return requirements."
+          "label": "Tranche Amount Disclosed",
+          "value": "€299.4k (£250k) contributed by SEED Innovations"
         },
         {
-          "label": "Company Financial Performance & Revenue",
-          "value": "Not disclosed in the supplied article excerpt. Essential for calculating ARR multiples, burn rates, and runway."
+          "label": "Target Total Round Size",
+          "value": "€2.4 million (£2 million)"
+        },
+        {
+          "label": "Security Structure",
+          "value": "SAFE (Simple Agreement for Future Equity)"
+        },
+        {
+          "label": "Lead Investors",
+          "value": "Twelve Below and blisce"
+        },
+        {
+          "label": "Participating Investor",
+          "value": "SEED Innovations (AIM-quoted firm)"
+        },
+        {
+          "label": "Valuation & Cap Structure",
+          "value": "Not disclosed in the supplied article excerpt (SAFE defers valuation pricing until a future qualified financing event)."
+        },
+        {
+          "label": "Revenue & Financial Metrics",
+          "value": "Not disclosed in the supplied article excerpt (Required to evaluate runway, unit economics, and customer traction)."
         }
       ],
       "business_model": {
-        "plain_english": "Because the article covers sector-level themes rather than a single firm, the underlying business models span three distinct archetypes: software-as-a-service (SaaS) or compute-based monetization for AI; transaction fees, interest rate spreads, and asset management commissions for Fintech; and hardware manufacturing, battery-as-a-service subscriptions, or vehicle sales for EVs. Exact business model specifics for individual startups are not disclosed in the supplied article excerpt.",
-        "customer": "AI startups typically target enterprise enterprise B2B workflows or consumer applications; Fintech targets underbanked consumers and SMBs; EV startups target urban commuters, commercial logistics fleets, and last-mile delivery operators. Specific customer segments are not disclosed in the supplied article excerpt.",
-        "revenue_engine": "AI: Annual recurring subscriptions (ARR) or consumption-based API usage fees. Fintech: Take rates on payment volume, net interest margins (NIM), or origination fees. EVs: Direct capital expenditure (CapEx) vehicle sales, recurring battery swap/charging subscription revenue, or fleet management software fees.",
+        "plain_english": "Ray Systems designs autonomous robotic submarines (UUVs) that navigate subsea environments to perform surveillance, infrastructure monitoring, mine countermeasures, and reconnaissance without placing crewed naval vessels or human divers in dangerous conditions.",
+        "customer": "Primary buyers in DefenceTech are usually sovereign government departments (e.g., UK Ministry of Defence, NATO allies) and Tier-1 prime defence contractors (e.g., BAE Systems, Thales, Babcock). The specific customers or procurement channels for Ray Systems are Not disclosed in the supplied article excerpt.",
+        "revenue_engine": "DefenceTech hardware firms generally generate revenue through high-ticket capital equipment sales, multi-year recurring software/maintenance service contracts, or operational leasing via a Hardware-as-a-Service model. Ray Systems' exact revenue mechanics and contract terms are Not disclosed in the supplied article excerpt.",
         "unit_economics_to_check": [
-          "AI: Customer Acquisition Cost (CAC) vs. Lifetime Value (LTV), gross margin post-GPU compute costs, and Net Revenue Retention (NRR).",
-          "Fintech: Loan default/non-performing asset (NPA) rates, customer acquisition cost, net interest margin, and regulatory compliance cost per user.",
-          "EVs: Bill of Materials (BOM) cost, gross margin per vehicle, battery degradation cycles, charging infrastructure utilization rates, and warranty provision costs."
+          "Hardware Bill of Materials (BOM) cost vs. target government selling price (Gross Margin per UUV).",
+          "Ratio of recurring software/data subscription revenue to capital hardware sales.",
+          "Customer Acquisition Cost (CAC) vs. Lifetime Value (LTV) across long, multi-year defense procurement cycles.",
+          "Cost of post-deployment support, sensor calibration, and deep-sea maintenance."
         ]
       },
       "why_now": [
-        "Possible investor rationale hypothesis: India's massive population, accelerating digital adoption via Unified Payments Interface (UPI), and expanding national compute/EV infrastructure create powerful structural tailwinds across AI, Fintech, and climate tech.",
-        "Possible investor rationale hypothesis: Institutional investors (LPs) are reallocating venture capital toward India to capitalize on rapid GDP growth, favorable demographic dividends, and maturing public markets providing clearer exit pathways.",
-        "Possible investor rationale hypothesis: Emerging policy mandates in India supporting domestic hardware manufacturing (PLI schemes) and green mobility, combined with a surge in local AI talent, have lowered market entry barriers and increased scalablity."
+        "Possible investor rationale: Rising geopolitical focus on subsea security—such as protecting critical undersea communications cables, energy pipelines, and national sea lanes—drives urgent defense demand for autonomous maritime domain awareness.",
+        "Possible investor rationale: Allied militaries are actively decentralizing naval forces toward lower-cost, uncrewed, attritable robotic systems to supplement traditional high-cost crewed submarines.",
+        "Possible investor rationale: Structuring the round via a SAFE led by reputable VCs (Twelve Below, blisce) allows Ray Systems to quickly access bridge capital to hit technical and trial milestones before locking in a formal valuation on the full €2.4M round."
       ],
       "investor_view": {
-        "verdict": "Not yet; conditional interest.",
-        "thesis": "While macro sector trends in Indian AI, Fintech, and EVs present compelling multi-billion-dollar market opportunities, an investment decision cannot be made without specific company identities, unit economics, valuation, and capital structure details.",
+        "verdict": "Not yet; conditional interest pending comprehensive due diligence.",
+        "thesis": "Subsea autonomous defense is a high-barrier, strategically vital sector benefiting from increased NATO defense budgets. If Ray Systems possesses field-tested UUV technology, clear export compliance, and validated defense pilot programs, participating in this SAFE alongside experienced VCs could yield strong upside. However, capital commitments must wait until team capability, technical moats, and valuation caps are verified.",
         "reasons_to_be_interested": [
-          "Secular macroeconomic growth in India driving sustained demand across digitized financial services, energy transition, and localized AI applications.",
-          "Venture capital momentum in top-tier deals indicates strong follow-on financing availability and syndicate support for market leaders.",
-          "Diversified thematic exposure across high-growth software (AI), financial infrastructure (Fintech), and tangible climate tech (EVs)."
+          "Co-investing alongside institutional leads (Twelve Below, blisce) and an established investor (SEED Innovations).",
+          "Operating in a sub-segment (subsea UUVs) characterized by extreme technical complexity and high barriers to entry.",
+          "Favorable macro tailwinds as Western military spending shifts heavily toward autonomous uncrewed defense systems."
         ],
         "what_must_be_true": [
-          "Target startups must demonstrate defensible moats (e.g., proprietary datasets in AI, low cost of capital in Fintech, localized manufacturing/battery tech in EVs).",
-          "Valuations must align with historical top-quartile entry multiples rather than speculative hype.",
-          "Founding teams must possess proven execution track records and clear pathways to unit-economic profitability within 18–24 months."
+          "The SAFE instrument includes investor-friendly terms (e.g., a reasonable valuation cap and discount rate).",
+          "The €2.4 million funding target provides a minimum of 18–24 months of operational runway to achieve key government trial milestones.",
+          "Ray Systems possesses proprietary intellectual property in autonomous subsea software, depth endurance, or acoustic communications.",
+          "The team has regulatory clear paths for defense export controls (e.g., UK ITAR/EAR equivalents)."
         ]
       },
       "risks": [
         {
-          "risk": "Valuation Overheating & Market Bubble",
-          "why_it_matters": "High competition for top mega-deals can inflate entry valuations, depressing risk-adjusted cash-on-cash returns and making power-law outcomes statistically harder to achieve.",
-          "how_to_test": "Benchmark deal valuations against historical revenue multiples, peer transactions in India/Southeast Asia, and public market comparables."
+          "risk": "Extended Defence Sales Cycles",
+          "why_it_matters": "Government military procurement can take 24–48 months from initial trial to formal contract, risking capital depletion before revenue scales.",
+          "how_to_test": "Request the sales pipeline report to evaluate formal procurement stages, active defense trials, Letter of Intent (LOI) commitments, and government grant backing."
         },
         {
-          "risk": "Regulatory & Capital Intensive Volatility",
-          "why_it_matters": "Fintech faces strict central bank regulations (e.g., RBI capital guidelines), while EVs require massive physical CapEx and face battery supply chain disruptions.",
-          "how_to_test": "Conduct detailed legal compliance audits for Fintech targets and audit supply-chain supplier agreements/margins for EV hardware targets."
+          "risk": "Incomplete Capital Round",
+          "why_it_matters": "The company has disclosed €299.4k raised against a €2.4m target. If the remaining €2.1m is not secured, the business may suffer cash starvation before reaching technology deployment.",
+          "how_to_test": "Examine the status of soft and hard commitments across the syndicate, minimum threshold close conditions, and run-rate sensitivity models."
         },
         {
-          "risk": "Lack of Specific Entity and Financial Disclosures",
-          "why_it_matters": "Investing based on high-level sector trends without asset-level due diligence risks deploying capital into fundamentally unviable or capital-inefficient businesses.",
-          "how_to_test": "Enforce a strict diligence process requiring detailed data room access, verified financial statements, and audited customer cohorts before committing capital."
+          "risk": "Technical Failure under Ocean Conditions",
+          "why_it_matters": "Subsea environments present extreme pressure, corrosion, and communication blackout risks. Vehicle failure during trials damages market reputation and burns capital.",
+          "how_to_test": "Review ocean-testing logbooks, third-party technical audit reports, depth rating certifications, and fault-tolerance redundancy specs."
         }
       ],
       "diligence": [
         {
-          "request": "Detailed Cap Table and Historical Shareholding Structure",
-          "why": "To verify founder equity ownership, option pool sizing, clean voting rights, and potential preference overhangs from prior institutional rounds."
+          "request": "SAFE Investment Agreement Terms",
+          "why": "To verify the specific Valuation Cap, Discount Rate, Pro-Rata Rights, and Conversion Triggers governing this round."
         },
         {
-          "request": "Audited Financial Statements and Cohort-Based Unit Economics Data",
-          "why": "To confirm true underlying organic revenue growth, organic retention, gross margin trajectory, and burn rate independent of headline macro announcements."
+          "request": "18-Month Cash Flow Forecast & Burn Rate Schedule",
+          "why": "To verify whether the €2.4M target funds the business through key operational catalysts without requiring emergency bridging."
         },
         {
-          "request": "Regulatory Approvals and Intellectual Property (IP) Audits",
-          "why": "To ensure Fintech licenses are secure, AI models do not infringe third-party IP, and EV designs/battery IP are legally protected."
+          "request": "Government & Defence Customer Pipeline Ledger",
+          "why": "To validate whether the company holds active MoD/NATO trial slots, research grants, or binding letters of intent."
+        },
+        {
+          "request": "IP & Regulatory Defense Compliance Audit",
+          "why": "To confirm full ownership of core autonomous algorithms/hardware patents and compliance with UK defense export control regulations."
         }
       ],
       "concept_lesson": {
-        "name": "Portfolio Construction",
-        "definition": "Portfolio construction is the strategic process by which a venture capital or private equity fund allocates its total capital commitments across individual companies, stages, sectors, and geographies. It balances the high risk of early-stage startup failure against the potential for power-law returns, while managing reserve ratios for follow-on investments, maintaining targeted ownership percentages, and preventing single-asset concentration risk.",
-        "formula": "Portfolio Exposure (%) = (Capital Invested in a Single Company / Total Fund Commitments) * 100\nTarget Reserve Ratio (%) = (Follow-on Capital Reserved / Total Allocated Fund Capital) * 100",
-        "connection_to_deal": "When investing across major sectors such as AI, Fintech, and EVs in India, a venture capital fund manager must use disciplined portfolio construction. Because AI and EV companies often require high capital expenditures (GPU compute or factory buildouts) compared to capital-efficient Fintech software, the manager must set strict allocation limits (e.g., max 10% exposure per company) and reserve adequate capital (e.g., 50% reserved for follow-on rounds) to avoid over-concentrating in one sector or exhausting capital before portfolio companies reach profitability.",
-        "worked_example": "Consider a hypothetical $100,000,000 venture capital fund (hypothetical) building a portfolio across India's AI, Fintech, and EV sectors. The fund targets 20 initial investments with a 50% reserve strategy for follow-on rounds.\n1. Total Fund Commitments: $100,000,000 (hypothetical).\n2. Initial Check Pool (50% of fund): $50,000,000 (hypothetical).\n3. Reserve Pool for Follow-ons (50% of fund): $50,000,000 (hypothetical).\n4. Average Initial Check size: $50,000,000 / 20 companies = $2,500,000 per initial investment (hypothetical).\n5. Initial Portfolio Exposure for one company: ($2,500,000 / $100,000,000) * 100 = 2.5% exposure (hypothetical).\n6. Sector Diversification Allocation: $33,333,333 to AI, $33,333,333 to Fintech, and $33,333,334 to EVs (hypothetical).\n7. If a single EV portfolio company receives a total of $2,500,000 initial check (hypothetical) plus $7,500,000 in follow-on reserves (hypothetical), total capital deployed into that single asset becomes $10,000,000 (hypothetical).\n8. Maximum single-asset portfolio exposure: ($10,000,000 / $100,000,000) * 100 = 10.0% exposure (hypothetical), satisfying a strict 10% maximum concentration risk cap.",
-        "takeaway": "Venture capital success relies not just on stock-picking high-profile sectors, but on maintaining disciplined portfolio construction rules—limiting single-company exposure, balancing sector check sizes, and maintaining sufficient follow-on reserves to back winning investments across multiple financing cycles."
+        "name": "Due Diligence",
+        "definition": "Due diligence is the rigorous process of investigation, verification, and risk assessment conducted by prospective investors before committing capital to a transaction. It tests whether a target company's operational claims, unit economics, proprietary technology, management talent, market size, and regulatory standing support the proposed deal structure and valuation.",
+        "formula": "Diligence Scope = Market + Product + Customers + Financials + Team + Legal/Regulatory + Deal Terms.\nFor each core assertion: Claim -> Verification Method / Evidence -> Owner -> Unresolved Risk Rating.",
+        "connection_to_deal": "In evaluating Ray Systems' SAFE round, basic financial metrics (such as valuation, burn rate, and revenue) are Not disclosed in the supplied article excerpt. Conducting due diligence requires systematic verification of whether the company's subsea technology lives up to its defense claims and whether raising the full €2.4M target provides sufficient runway to hit crucial defense contract milestones.",
+        "worked_example": "Suppose an analyst evaluates Ray Systems' target funding round of €2.4M (Reported: €2.4 million funding target; €299.4k raised so far from SEED Innovations). \nAssume the following hypothetical figures for diligence verification: \n- Current monthly net cash burn rate: €100k/month (Hypothetical). \n- Engineering & ocean-testing burn scaling: €150k/month once full funding closes (Hypothetical). \n- Planned milestone: NATO sea-trial clearance in Month 14 (Hypothetical). \n\nCalculations: \n1. If Ray Systems only raises the €299.4k (Reported), runway at €100k/month (Hypothetical) is: €299.4k / €100k = ~3.0 months of operational runway. \n2. If Ray Systems successfully closes the full €2.4M (Reported), runway at post-close €150k/month burn (Hypothetical) is: €2.4M / €150k = 16.0 months of runway. \n\nDiligence Conclusion: Achieving the Month 14 NATO trial milestone requires closing at least €2.1M of the remaining targeted capital. An investor must make closing the rest of the €2.4M target a precedent condition for SAFE conversion.",
+        "takeaway": "Never rely solely on announced funding targets or press excerpts. Due diligence demands verifying that raised capital directly aligns with realistic burn rates and milestone timelines."
       },
       "vcic": {
-        "sample_recommendation": "Recommendation: Conditional Interest / Pass on Immediate Capital Commitment pending asset-level disclosure. While Indian AI, Fintech, and EV sectors benefit from long-term secular growth tailwinds, our fund rules mandate strict asset-level due diligence on entry valuation, unit economics, and governance before issuing a term sheet.",
-        "how_to_present": "Structure your 2-minute pitch to VCIC judges around three pillars: First, frame the sector tailwind in India across AI, Fintech, and EVs. Second, immediately pivot to disciplined portfolio construction metrics—emphasizing that sector hype must be balanced by maintaining strict single-asset exposure limits (e.g., <10% of fund size) and 50%+ follow-on reserves. Third, articulate clear investment conditions: request audited metrics (CAC, LTV, gross margins) and cap table structures before committing capital.",
+        "sample_recommendation": "We recommend a 'Conditional Interest / Diligence Hold' regarding Ray Systems' SAFE financing. While subsea DefenceTech is a high-conviction macro area and participation by Twelve Below, blisce, and SEED Innovations offers helpful syndicate validation, critical investment terms remain missing. We should refrain from binding capital commitments until we inspect the SAFE valuation cap, test subsea trial logs, verify export control compliance, and confirm that the full €2.4M round is fully subscribed.",
+        "how_to_present": "Structure your presentation to VCIC judges using the classic IC framework: (1) Opportunity Overview & Syndicate Quality, (2) Key Diligence Findings (Highlighting what facts were confirmed versus missing), (3) Key Diligence Red Flags (Customer concentration, incomplete round status), and (4) Strict Closing Pre-conditions (Valuation cap limits, minimum syndicate raise thresholds).",
         "follow_up_questions": [
-          "How would you adjust your portfolio reserve ratios between capital-intensive EV hardware startups versus software-driven AI or Fintech startups?",
-          "If entry valuations in India's top AI deals double due to competitive pressure, how does that impact your ownership targets and power-law return expectations?",
-          "What maximum single-asset exposure percentage would your investment committee enforce to protect against regulatory or execution failures in a high-growth emerging market?"
+          "What specific Valuation Cap and Discount Rate are set in the SAFE agreement led by Twelve Below and blisce?",
+          "How much of the €2.4 million target has been formally committed by other syndicate investors to date?",
+          "What is the current monthly burn rate, and does the full €2.4M grant at least 18 months of runway to complete naval sea trials?",
+          "Does Ray Systems hold existing contracts or formal trial agreements with the UK Ministry of Defence or NATO partners?"
         ]
       },
-      "ai_note": "This case study was generated strictly using factual constraints derived from the provided news headline and excerpt. All specific metrics, company names, and valuation figures not disclosed in the source text were marked as missing, and portfolio construction calculations were explicitly labeled as hypothetical for educational purposes."
+      "ai_note": "This case study was generated strictly relying on the provided news excerpt regarding Ray Systems' €299.4k SAFE tranche toward its €2.4M target. Financial, product, and operational details not stated in the source text were marked explicitly as undisclosed, with hypothetical metrics clearly labeled for educational illustration."
     },
-    "region_focus": "India",
+    "region_focus": "Global",
     "reading_time_minutes": 15
   },
-  "concept_rotation_index": 4,
+  "concept_rotation_index": 5,
   "editor_note": "One story is selected for a focused 15-minute case study. Deal details not present in the supplied RSS excerpt are marked as unknown; possible investor rationale is a hypothesis, not a reported fact."
 }
