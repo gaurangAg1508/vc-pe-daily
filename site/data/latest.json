@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-31",
-  "generated_at": "2026-12-31T11:41:50.522645+08:00",
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T11:48:24.040481+08:00",
   "timezone": "Asia/Singapore",
   "title": "VC & PE Daily",
   "subtitle": "One deal. One investor lens. Fifteen minutes of learning.",
   "sources_checked": 15,
-  "candidate_count": 77,
+  "candidate_count": 65,
   "sources_with_errors": [
     "Entrackr: HTTPError: HTTP Error 404: Not Found",
     "Tech.eu: HTTPError: HTTP Error 403: Forbidden",
@@ -15,20 +15,20 @@
   ],
   "case_study": {
     "story": {
-      "title": "Bengaluru Retains Startup Funding Crown In 2026, Mumbai Leads IPOs",
-      "url": "https://inc42.com/buzz/bengaluru-retains-startup-funding-crown-in-2026-mumbai-leads-ipos/",
-      "summary": "Bengaluru retained its position as India’s most-funded startup hub in 2026, attracting nearly half of the capital raised during the…",
-      "source": "Inc42",
-      "region": "India",
-      "published_at": "2026-12-31T02:30:48+00:00"
+      "title": "Krakow-based intoDNA raises €1 million to deliver decision-grade insights into DNA damage and repair biology",
+      "url": "https://www.eu-startups.com/2026/12/krakow-based-intodna-raises-e1-million-to-deliver-decision-grade-insights-into-dna-damage-and-repair-biology/",
+      "summary": "intoDNA, a Krakow-based BioTech company providing biopharma and clinicians with decision-grade insights into DNA damage and repair biology, has raised €1 million. The early-stage funding came from Bitspiration VC through its Bitspiration Biotech III, the biotechnology fund of the Polish VC. In a LinkedIn post, the VC firm said this is the fund’s first investment. […] The post Krakow-based intoDNA raises €1 million to deliver decision-grade insights into DNA damage and repair biology appeared first on EU-Startups .",
+      "source": "EU-Startups",
+      "region": "Global",
+      "published_at": "2026-12-31T08:01:09+00:00"
     },
     "analysis": {
-      "company_at_a_glance": "The selected story concerns Bengaluru Retains Startup Funding Crown In 2026, Mumbai Leads IPOs. The RSS excerpt is a starting point, not a full company profile.",
-      "what_happened": "Bengaluru retained its position as India’s most-funded startup hub in 2026, attracting nearly half of the capital raised during the…",
+      "company_at_a_glance": "The selected story concerns Krakow-based intoDNA. The RSS excerpt is a starting point, not a full company profile.",
+      "what_happened": "intoDNA, a Krakow-based BioTech company providing biopharma and clinicians with decision-grade insights into DNA damage and repair biology, has raised €1 million. The early-stage funding came from Bitspiration VC through its Bitspiration Biotech III, the biotechnology fund of the Polish VC. In a LinkedIn post, the VC firm said this is the fund’s first investment. […] The post Krakow-based intoDNA raises €1 million to deliver decision-grade insights into DNA damage and repair biology appeared first on EU-Startups .",
       "deal_facts": [
         {
           "label": "Company",
-          "value": "Bengaluru Retains Startup Funding Crown In 2026, Mumbai Leads IPOs"
+          "value": "Krakow-based intoDNA"
         },
         {
           "label": "Deal type",
@@ -116,11 +116,11 @@
         }
       ],
       "concept_lesson": {
-        "name": "Pre-money vs post-money valuation",
-        "definition": "Pre-money valuation is what the company is worth immediately before new investment. Post-money valuation is the value immediately after the investment.",
-        "formula": "Post-money = Pre-money + New investment. Investor ownership = Investment / Post-money.",
+        "name": "Liquidation preference",
+        "definition": "A contractual right that determines how preferred shareholders get paid relative to ordinary shareholders when the company is sold or wound up.",
+        "formula": "For a simple 1x non-participating preference, the investor generally chooses the greater of invested capital or their as-converted share of proceeds, subject to the contract.",
         "connection_to_deal": "The excerpt does not disclose enough transaction detail to calculate this concept for the selected company. Use the clearly labelled illustration to learn the mechanics, then plug in verified deal terms if the article reports them.",
-        "worked_example": "Illustrative example: a $4m investment at a $16m pre-money valuation gives a $20m post-money valuation and 20% ownership. These numbers are not facts about today's company.",
+        "worked_example": "Illustrative example: an investor puts in $5m for 25%. If the company sells for $12m, a 1x non-participating investor compares $5m preference with $3m conversion proceeds and would normally choose $5m. Actual terms and seniority matter.",
         "takeaway": "Separate a company's operating quality from the price and terms at which you invest."
       },
       "vcic": {
@@ -134,9 +134,9 @@
       },
       "ai_note": "Basic rule-based teaching template. Add the optional Gemini API secret to generate a company-specific analysis."
     },
-    "region_focus": "India",
+    "region_focus": "Global",
     "reading_time_minutes": 15
   },
-  "concept_rotation_index": 0,
+  "concept_rotation_index": 1,
   "editor_note": "One story is selected for a focused 15-minute case study. Deal details not present in the supplied RSS excerpt are marked as unknown; possible investor rationale is a hypothesis, not a reported fact."
 }
